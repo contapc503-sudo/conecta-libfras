@@ -12,13 +12,6 @@
 
 <title>Hospital Cuidar - Acessibilidade</title>
 
-<!-- FIREBASE -->
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
-
 
 <style>
 
@@ -35,7 +28,6 @@
 
     --text: #1e293b;
     --muted: #64748b;
-
     --border: #e2e8f0;
 
     --radius: 16px;
@@ -46,7 +38,6 @@
 * {
 
     box-sizing: border-box;
-
     margin: 0;
     padding: 0;
 
@@ -77,7 +68,6 @@ body {
     display: flex;
 
     align-items: center;
-
     justify-content: center;
 
     padding: 20px;
@@ -127,8 +117,7 @@ body {
 
     display: grid;
 
-    grid-template-columns:
-        repeat(2, 1fr);
+    grid-template-columns: repeat(2, 1fr);
 
     gap: 25px;
 
@@ -149,8 +138,7 @@ body {
 
     transition: .25s;
 
-    box-shadow:
-        0 10px 30px rgba(0,0,0,.05);
+    box-shadow: 0 10px 30px rgba(0,0,0,.05);
 
 }
 
@@ -159,12 +147,10 @@ body {
 
     transform: translateY(-5px);
 
-    border-color:
-        var(--primary);
+    border-color: var(--primary);
 
     box-shadow:
-        0 15px 35px
-        rgba(14,165,233,.15);
+        0 15px 35px rgba(14,165,233,.15);
 
 }
 
@@ -205,7 +191,6 @@ body {
     display: none;
 
     align-items: center;
-
     justify-content: center;
 
     padding: 20px;
@@ -226,8 +211,7 @@ body {
     border-radius: 22px;
 
     box-shadow:
-        0 15px 40px
-        rgba(0,0,0,.08);
+        0 15px 40px rgba(0,0,0,.08);
 
 }
 
@@ -302,8 +286,7 @@ body {
 
 .campo input:focus {
 
-    border-color:
-        var(--primary);
+    border-color: var(--primary);
 
 }
 
@@ -318,8 +301,7 @@ body {
 
     border-radius: 10px;
 
-    background:
-        var(--primary);
+    background: var(--primary);
 
     color: white;
 
@@ -334,8 +316,7 @@ body {
 
 .btn:hover {
 
-    background:
-        var(--primary-dark);
+    background: var(--primary-dark);
 
 }
 
@@ -344,11 +325,9 @@ body {
 
     margin-top: 10px;
 
-    background:
-        #e2e8f0;
+    background: #e2e8f0;
 
-    color:
-        var(--text);
+    color: var(--text);
 
 }
 
@@ -357,11 +336,9 @@ body {
 
     display: none;
 
-    background:
-        #fee2e2;
+    background: #fee2e2;
 
-    color:
-        #b91c1c;
+    color: #b91c1c;
 
     padding: 12px;
 
@@ -398,8 +375,7 @@ body {
 
     background: white;
 
-    border-bottom:
-        1px solid var(--border);
+    border-bottom: 1px solid var(--border);
 
     padding: 18px 25px;
 
@@ -423,8 +399,7 @@ body {
 
     font-size: 12px;
 
-    color:
-        var(--success);
+    color: var(--success);
 
     font-weight: bold;
 
@@ -458,19 +433,13 @@ body {
 }
 
 
-/* =====================================================
-   CARDS
-===================================================== */
-
 .card {
 
     background: white;
 
-    border:
-        1px solid var(--border);
+    border: 1px solid var(--border);
 
-    border-radius:
-        var(--radius);
+    border-radius: var(--radius);
 
     padding: 20px;
 
@@ -491,14 +460,11 @@ body {
 
 .card:hover {
 
-    border-color:
-        var(--primary);
+    border-color: var(--primary);
 
-    background:
-        #e0f2fe;
+    background: #e0f2fe;
 
-    transform:
-        translateY(-2px);
+    transform: translateY(-2px);
 
 }
 
@@ -511,8 +477,7 @@ body {
 
     height: 60px;
 
-    background:
-        #f1f5f9;
+    background: #f1f5f9;
 
     border-radius: 12px;
 
@@ -536,8 +501,7 @@ body {
 
 .card span {
 
-    color:
-        var(--muted);
+    color: var(--muted);
 
     font-size: 13px;
 
@@ -545,7 +509,7 @@ body {
 
 
 /* =====================================================
-   PAGINAS
+   TELAS
 ===================================================== */
 
 .pagina {
@@ -562,9 +526,28 @@ body {
 }
 
 
-/* =====================================================
-   BOTÕES
-===================================================== */
+.video {
+
+    height: 280px;
+
+    background: #111827;
+
+    color: white;
+
+    border-radius: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 60px;
+
+    margin-bottom: 15px;
+
+}
+
 
 button {
 
@@ -583,8 +566,7 @@ button {
 
 .btn-principal {
 
-    background:
-        var(--primary);
+    background: var(--primary);
 
     color: white;
 
@@ -593,8 +575,7 @@ button {
 
 .btn-danger {
 
-    background:
-        var(--danger);
+    background: var(--danger);
 
     color: white;
 
@@ -603,72 +584,9 @@ button {
 
 .btn-cinza {
 
-    background:
-        #e2e8f0;
+    background: #e2e8f0;
 
-    color:
-        var(--text);
-
-}
-
-
-/* =====================================================
-   CÓDIGO DO ATENDIMENTO
-===================================================== */
-
-.codigo-box {
-
-    background:
-        #e0f2fe;
-
-    border:
-        2px solid var(--primary);
-
-    border-radius:
-        16px;
-
-    padding: 20px;
-
-    text-align: center;
-
-    margin-bottom: 20px;
-
-}
-
-
-.codigo-box small {
-
-    display: block;
-
-    color:
-        var(--muted);
-
-    margin-bottom: 8px;
-
-}
-
-
-.codigo {
-
-    font-size: 32px;
-
-    font-weight: bold;
-
-    letter-spacing: 6px;
-
-    color:
-        var(--primary-dark);
-
-}
-
-
-.conexao {
-
-    margin-top: 10px;
-
-    font-size: 13px;
-
-    font-weight: bold;
+    color: var(--text);
 
 }
 
@@ -683,14 +601,11 @@ button {
 
     overflow-y: auto;
 
-    background:
-        #f8fafc;
+    background: #f8fafc;
 
-    border:
-        1px solid var(--border);
+    border: 1px solid var(--border);
 
-    border-radius:
-        15px;
+    border-radius: 15px;
 
     padding: 15px;
 
@@ -709,115 +624,136 @@ button {
 
     max-width: 80%;
 
-    padding:
-        12px 15px;
+    padding: 12px 15px;
 
-    border-radius:
-        12px;
+    border-radius: 12px;
 
-    line-height:
-        1.4;
+    line-height: 1.4;
 
-    font-size:
-        14px;
+    font-size: 14px;
 
-    word-wrap:
-        break-word;
+    word-wrap: break-word;
 
 }
 
 
 .mensagem.sistema {
 
-    background:
-        white;
+    background: white;
 
-    border:
-        1px solid var(--border);
+    border: 1px solid var(--border);
 
-    align-self:
-        flex-start;
+    align-self: flex-start;
 
 }
 
 
 .mensagem.eu {
 
-    background:
-        var(--primary);
+    background: var(--primary);
 
-    color:
-        white;
+    color: white;
 
-    align-self:
-        flex-end;
+    align-self: flex-end;
+
+}
+
+
+.mensagem.atendente {
+
+    background: #dcfce7;
+
+    border: 1px solid #bbf7d0;
+
+    align-self: flex-start;
 
 }
 
 
 .chat-input {
 
-    display:
-        flex;
+    display: flex;
 
-    gap:
-        8px;
+    gap: 8px;
 
 }
 
 
 .chat-input input {
 
-    flex:
-        1;
+    flex: 1;
 
-    border:
-        1px solid var(--border);
+    border: 1px solid var(--border);
 
-    padding:
-        13px;
+    padding: 13px;
 
-    border-radius:
-        10px;
+    border-radius: 10px;
 
-    outline:
-        none;
+    outline: none;
 
 }
 
 
 /* =====================================================
-   VÍDEO
+   IDENTIFICAÇÃO DO ATENDIMENTO
 ===================================================== */
 
-.video {
+.codigo-atendimento {
 
-    height:
-        280px;
+    background: #e0f2fe;
 
-    background:
-        #111827;
+    border: 1px solid #bae6fd;
 
-    color:
-        white;
+    padding: 15px;
 
-    border-radius:
-        18px;
+    border-radius: 12px;
 
-    display:
-        flex;
+    margin-bottom: 18px;
 
-    align-items:
-        center;
+    text-align: center;
 
-    justify-content:
-        center;
+}
 
-    font-size:
-        60px;
 
-    margin-bottom:
-        15px;
+.codigo-atendimento strong {
+
+    display: block;
+
+    font-size: 20px;
+
+    color: var(--primary-dark);
+
+    margin-top: 5px;
+
+}
+
+
+/* =====================================================
+   STATUS FIREBASE
+===================================================== */
+
+.firebase-status {
+
+    padding: 10px;
+
+    border-radius: 10px;
+
+    font-size: 13px;
+
+    margin-bottom: 15px;
+
+    background: #fef3c7;
+
+    color: #92400e;
+
+}
+
+
+.firebase-status.online {
+
+    background: #dcfce7;
+
+    color: #166534;
 
 }
 
@@ -828,325 +764,169 @@ button {
 
 #sistema-atendente {
 
-    padding:
-        20px;
+    padding: 20px;
 
 }
 
 
 .painel {
 
-    max-width:
-        1400px;
+    max-width: 1400px;
 
-    min-height:
-        calc(100vh - 40px);
+    min-height: calc(100vh - 40px);
 
-    margin:
-        auto;
+    margin: auto;
 
-    background:
-        white;
+    background: white;
 
-    border-radius:
-        20px;
+    border-radius: 20px;
 
-    border:
-        1px solid var(--border);
+    border: 1px solid var(--border);
 
-    overflow:
-        hidden;
+    overflow: hidden;
 
-    display:
-        grid;
+    display: grid;
 
-    grid-template-columns:
-        230px 1fr 230px;
+    grid-template-columns: 230px 1fr 230px;
 
 }
 
 
 .sidebar {
 
-    border-right:
-        1px solid var(--border);
+    border-right: 1px solid var(--border);
 
-    padding:
-        20px;
+    padding: 20px;
 
 }
 
 
 .sidebar h3 {
 
-    font-size:
-        12px;
+    font-size: 12px;
 
-    text-transform:
-        uppercase;
+    text-transform: uppercase;
 
-    color:
-        var(--muted);
+    color: var(--muted);
 
-    margin-bottom:
-        20px;
+    margin-bottom: 20px;
 
 }
 
 
 .historico {
 
-    background:
-        #f8fafc;
+    background: #f8fafc;
 
-    padding:
-        12px;
+    padding: 12px;
 
-    border-radius:
-        10px;
+    border-radius: 10px;
 
-    margin-bottom:
-        8px;
+    margin-bottom: 8px;
 
-    font-size:
-        13px;
+    font-size: 13px;
 
 }
 
 
 .area-atendimento {
 
-    padding:
-        25px;
+    padding: 25px;
 
-    display:
-        flex;
+    display: flex;
 
-    flex-direction:
-        column;
+    flex-direction: column;
 
 }
 
 
 .topo-atendimento {
 
-    display:
-        flex;
+    display: flex;
 
-    justify-content:
-        space-between;
+    justify-content: space-between;
 
-    align-items:
-        center;
+    align-items: center;
 
-    padding-bottom:
-        15px;
+    padding-bottom: 15px;
 
-    border-bottom:
-        1px solid var(--border);
+    border-bottom: 1px solid var(--border);
 
-    margin-bottom:
-        15px;
+    margin-bottom: 15px;
 
 }
 
 
 .macros {
 
-    display:
-        flex;
+    display: flex;
 
-    flex-wrap:
-        wrap;
+    flex-wrap: wrap;
 
-    gap:
-        7px;
+    gap: 7px;
 
-    margin-bottom:
-        15px;
+    margin-bottom: 15px;
 
 }
 
 
 .macro {
 
-    background:
-        #ecfdf5;
+    background: #ecfdf5;
 
-    color:
-        #047857;
+    color: #047857;
 
-    border:
-        1px solid #a7f3d0;
+    border: 1px solid #a7f3d0;
 
-    padding:
-        8px 10px;
+    padding: 8px 10px;
 
-    font-size:
-        12px;
+    font-size: 12px;
 
 }
 
 
 .area-atendimento .chat {
 
-    flex:
-        1;
+    flex: 1;
 
-    height:
-        auto;
+    height: auto;
 
-    min-height:
-        400px;
+    min-height: 400px;
 
 }
 
 
 .telemetria {
 
-    border-left:
-        1px solid var(--border);
+    border-left: 1px solid var(--border);
 
-    padding:
-        20px;
+    padding: 20px;
 
 }
 
 
 .tele-card {
 
-    background:
-        #f8fafc;
+    background: #f8fafc;
 
-    border:
-        1px solid var(--border);
+    border: 1px solid var(--border);
 
-    padding:
-        15px;
+    padding: 15px;
 
-    border-radius:
-        12px;
+    border-radius: 12px;
 
-    margin-bottom:
-        12px;
+    margin-bottom: 12px;
 
 }
 
 
 .tele-card small {
 
-    display:
-        block;
+    display: block;
 
-    color:
-        var(--muted);
+    color: var(--muted);
 
-    margin-bottom:
-        5px;
-
-}
-
-
-/* =====================================================
-   MODAL CONECTAR
-===================================================== */
-
-.modal {
-
-    position:
-        fixed;
-
-    inset:
-        0;
-
-    background:
-        rgba(15,23,42,.65);
-
-    display:
-        none;
-
-    align-items:
-        center;
-
-    justify-content:
-        center;
-
-    padding:
-        20px;
-
-    z-index:
-        999;
-
-}
-
-
-.modal-card {
-
-    background:
-        white;
-
-    width:
-        100%;
-
-    max-width:
-        420px;
-
-    border-radius:
-        20px;
-
-    padding:
-        30px;
-
-    text-align:
-        center;
-
-}
-
-
-.modal-card h2 {
-
-    margin-bottom:
-        10px;
-
-}
-
-
-.modal-card p {
-
-    color:
-        var(--muted);
-
-    margin-bottom:
-        20px;
-
-}
-
-
-.modal-card input {
-
-    width:
-        100%;
-
-    padding:
-        15px;
-
-    border:
-        1px solid var(--border);
-
-    border-radius:
-        10px;
-
-    text-align:
-        center;
-
-    font-size:
-        22px;
-
-    letter-spacing:
-        5px;
-
-    margin-bottom:
-        12px;
+    margin-bottom: 5px;
 
 }
 
@@ -1155,20 +935,18 @@ button {
    RESPONSIVO
 ===================================================== */
 
-@media(max-width:850px) {
+@media(max-width: 850px) {
 
     .opcoes {
 
-        grid-template-columns:
-            1fr;
+        grid-template-columns: 1fr;
 
     }
 
 
     .painel {
 
-        grid-template-columns:
-            1fr;
+        grid-template-columns: 1fr;
 
     }
 
@@ -1176,47 +954,55 @@ button {
     .sidebar,
     .telemetria {
 
-        display:
-            none;
+        display: none;
 
     }
 
 
     #sistema-atendente {
 
-        padding:
-            10px;
+        padding: 10px;
 
     }
 
 }
 
 
-@media(max-width:500px) {
+@media(max-width: 600px) {
 
     .paciente {
 
-        margin:
-            15px auto;
+        margin: 15px auto;
 
-        padding:
-            15px;
+        padding: 15px;
+
+    }
+
+
+    .paciente-header {
+
+        padding: 15px;
 
     }
 
 
     .chat {
 
-        height:
-            55vh;
+        height: 55vh;
 
     }
 
 
-    .codigo {
+    .chat-input {
 
-        font-size:
-            26px;
+        flex-direction: row;
+
+    }
+
+
+    .chat-input button {
+
+        padding: 13px;
 
     }
 
@@ -1247,7 +1033,8 @@ button {
         </h1>
 
         <p>
-            Sistema de acessibilidade e atendimento.
+            Bem-vindo ao sistema de acessibilidade.
+            Selecione como deseja entrar.
         </p>
 
 
@@ -1268,8 +1055,8 @@ button {
                 </h2>
 
                 <span>
-                    Acessar atendimento,
-                    Libras, chat e solicitar ajuda.
+                    Acessar atendimento, Libras,
+                    chat e solicitar ajuda.
                 </span>
 
             </div>
@@ -1290,7 +1077,7 @@ button {
 
                 <span>
                     Entrar no painel da recepção
-                    e conversar com pacientes.
+                    e atender pacientes.
                 </span>
 
             </div>
@@ -1303,8 +1090,9 @@ button {
 </section>
 
 
+
 <!-- =====================================================
-     LOGIN ATENDENTE
+     LOGIN
 ===================================================== -->
 
 <section id="tela-login">
@@ -1315,16 +1103,21 @@ button {
             🧑‍💼
         </div>
 
+
         <h2>
             Painel do Atendente
         </h2>
+
 
         <p>
             Entre com suas credenciais.
         </p>
 
 
-        <div id="erro-login" class="erro">
+        <div
+            id="erro-login"
+            class="erro"
+        >
             Usuário ou senha incorretos.
         </div>
 
@@ -1382,6 +1175,7 @@ button {
 </section>
 
 
+
 <!-- =====================================================
      SISTEMA PACIENTE
 ===================================================== -->
@@ -1399,16 +1193,19 @@ button {
             class="status"
             id="status-paciente"
         >
-            🔴 Desconectado
+            ● Atendimento disponível
         </span>
 
     </header>
 
 
+
     <main class="paciente">
 
 
-        <!-- ================= MENU ================= -->
+        <!-- =================================================
+             MENU
+        ================================================= -->
 
         <div
             id="pagina-inicio"
@@ -1419,44 +1216,14 @@ button {
                 Olá! Como podemos ajudar?
             </h2>
 
+
             <p class="paciente-sub">
                 Escolha uma opção abaixo.
             </p>
 
 
-            <!-- CÓDIGO -->
-
-            <div
-                class="codigo-box"
-                id="codigo-paciente-box"
-                style="display:none"
-            >
-
-                <small>
-                    Código do seu atendimento
-                </small>
-
-                <div
-                    class="codigo"
-                    id="codigo-paciente"
-                >
-                    ------
-                </div>
-
-                <div
-                    class="conexao"
-                    id="conexao-paciente"
-                >
-                    Aguardando atendente...
-                </div>
-
-            </div>
-
-
-            <div
-                class="card"
-                onclick="abrirPagina('pagina-libras')"
-            >
+            <div class="card"
+                 onclick="abrirPagina('pagina-libras')">
 
                 <div class="card-icon">
                     🤟
@@ -1477,10 +1244,9 @@ button {
             </div>
 
 
-            <div
-                class="card"
-                onclick="abrirPagina('pagina-chat')"
-            >
+
+            <div class="card"
+                 onclick="abrirPagina('pagina-chat')">
 
                 <div class="card-icon">
                     💬
@@ -1493,7 +1259,7 @@ button {
                     </b>
 
                     <span>
-                        Converse em tempo real com a recepção.
+                        Fale por escrito com a recepção.
                     </span>
 
                 </div>
@@ -1501,10 +1267,9 @@ button {
             </div>
 
 
-            <div
-                class="card"
-                onclick="abrirPagina('pagina-ajuda')"
-            >
+
+            <div class="card"
+                 onclick="abrirPagina('pagina-ajuda')">
 
                 <div
                     class="card-icon"
@@ -1520,7 +1285,7 @@ button {
                     </b>
 
                     <span>
-                        Solicite um profissional.
+                        Solicite um enfermeiro.
                     </span>
 
                 </div>
@@ -1539,7 +1304,10 @@ button {
         </div>
 
 
-        <!-- ================= LIBRAS ================= -->
+
+        <!-- =================================================
+             LIBRAS
+        ================================================= -->
 
         <div
             id="pagina-libras"
@@ -1549,6 +1317,7 @@ button {
             <h2>
                 🤟 Intérprete Libras
             </h2>
+
 
             <p class="paciente-sub">
                 Inicie uma chamada com o mediador.
@@ -1562,7 +1331,7 @@ button {
 
             <button
                 class="btn-principal"
-                onclick="iniciarVideo()"
+                onclick="alert('A função de vídeo será adicionada posteriormente.')"
             >
                 📹 Iniciar Vídeo
             </button>
@@ -1581,7 +1350,10 @@ button {
         </div>
 
 
-        <!-- ================= CHAT ================= -->
+
+        <!-- =================================================
+             CHAT
+        ================================================= -->
 
         <div
             id="pagina-chat"
@@ -1592,9 +1364,39 @@ button {
                 💬 Atendimento por Texto
             </h2>
 
+
             <p class="paciente-sub">
-                As mensagens serão recebidas pelo atendente em outro celular.
+                Converse em tempo real com o atendente.
             </p>
+
+
+            <!-- CÓDIGO DA SALA -->
+
+            <div class="codigo-atendimento">
+
+                <span>
+                    Código do seu atendimento
+                </span>
+
+                <strong id="codigo-paciente">
+                    Carregando...
+                </strong>
+
+                <small>
+                    Informe este código ao atendente.
+                </small>
+
+            </div>
+
+
+            <!-- STATUS FIREBASE -->
+
+            <div
+                id="firebase-status-paciente"
+                class="firebase-status"
+            >
+                🟡 Conectando ao servidor...
+            </div>
 
 
             <div
@@ -1614,8 +1416,8 @@ button {
 
                     <br><br>
 
-                    Seu atendimento será conectado
-                    a um atendente.
+                    Sua conversa será armazenada
+                    no sistema de atendimento.
 
                 </div>
 
@@ -1654,7 +1456,10 @@ button {
         </div>
 
 
-        <!-- ================= AJUDA ================= -->
+
+        <!-- =================================================
+             AJUDA
+        ================================================= -->
 
         <div
             id="pagina-ajuda"
@@ -1664,6 +1469,7 @@ button {
             <h2>
                 🚨 Ajuda Presencial
             </h2>
+
 
             <p class="paciente-sub">
                 Um profissional será chamado até você.
@@ -1708,9 +1514,11 @@ button {
 
         </div>
 
+
     </main>
 
 </section>
+
 
 
 <!-- =====================================================
@@ -1719,28 +1527,29 @@ button {
 
 <section id="sistema-atendente">
 
+
     <div class="painel">
 
 
-        <!-- ================= HISTÓRICO ================= -->
+        <!-- SIDEBAR -->
 
         <aside class="sidebar">
 
             <h3>
-                Histórico
+                Atendimentos
             </h3>
 
 
             <div id="historico-atendimentos">
 
                 <div
-                    id="sem-historico"
                     style="
                     color:#64748b;
                     font-size:13px;
                     text-align:center;
                     padding:20px 0;
                     "
+                    id="sem-historico"
                 >
                     Nenhum atendimento finalizado.
                 </div>
@@ -1750,7 +1559,8 @@ button {
         </aside>
 
 
-        <!-- ================= ATENDIMENTO ================= -->
+
+        <!-- ÁREA PRINCIPAL -->
 
         <main class="area-atendimento">
 
@@ -1759,20 +1569,24 @@ button {
 
                 <div>
 
-                    <strong id="titulo-conexao">
-                        🔴 Nenhum paciente conectado
+                    <strong id="titulo-atendimento">
+
+                        🟡 Aguardando paciente
+
                     </strong>
 
 
                     <div
-                        id="numero-atendimento"
                         style="
                         color:#64748b;
                         font-size:12px;
                         margin-top:4px;
                         "
                     >
-                        Aguardando código
+
+                        Digite o código do paciente para entrar
+                        na conversa.
+
                     </div>
 
                 </div>
@@ -1788,38 +1602,77 @@ button {
             </div>
 
 
-            <!-- ================= CONECTAR ================= -->
+
+            <!-- ENTRAR NA SALA -->
 
             <div
-                id="box-conectar"
-                class="codigo-box"
+                id="area-conectar"
+                style="
+                background:#f8fafc;
+                border:1px solid var(--border);
+                padding:15px;
+                border-radius:12px;
+                margin-bottom:15px;
+                "
             >
 
-                <small>
-                    Para conversar com o paciente,
-                    digite o código informado por ele.
-                </small>
+                <strong>
+                    🔑 Código do atendimento
+                </strong>
 
 
-                <button
-                    class="btn-principal"
-                    onclick="abrirModalCodigo()"
+                <p
+                    style="
+                    color:var(--muted);
+                    font-size:13px;
+                    margin:6px 0 12px;
+                    "
                 >
-                    🔗 Conectar paciente
-                </button>
+                    Digite o código mostrado no celular
+                    do paciente.
+                </p>
+
+
+                <div
+                    style="
+                    display:flex;
+                    gap:8px;
+                    "
+                >
+
+                    <input
+                        id="codigo-atendente"
+                        placeholder="Ex: CUIDAR-4821"
+                        style="
+                        flex:1;
+                        padding:12px;
+                        border:1px solid var(--border);
+                        border-radius:10px;
+                        "
+                    >
+
+
+                    <button
+                        class="btn-principal"
+                        onclick="entrarNaSalaAtendente()"
+                    >
+                        Entrar
+                    </button>
+
+                </div>
 
             </div>
 
 
-            <!-- ================= MACROS ================= -->
+
+            <!-- MACROS -->
 
             <div class="macros">
 
+
                 <button
                     class="macro"
-                    onclick="enviarMacro(
-                    'Olá! Como posso te ajudar hoje?'
-                    )"
+                    onclick="enviarMacro('Olá! Como posso te ajudar hoje?')"
                 >
                     👋 Boas-vindas
                 </button>
@@ -1827,9 +1680,7 @@ button {
 
                 <button
                     class="macro"
-                    onclick="enviarMacro(
-                    'Por favor, aguarde um momento enquanto verifico no sistema.'
-                    )"
+                    onclick="enviarMacro('Por favor, aguarde um momento enquanto verifico no sistema.')"
                 >
                     ⏳ Aguarde
                 </button>
@@ -1837,17 +1688,28 @@ button {
 
                 <button
                     class="macro"
-                    onclick="enviarMacro(
-                    'Tudo pronto! Por favor, siga até o Guichê 2.'
-                    )"
+                    onclick="enviarMacro('Tudo pronto! Por favor, siga até o Guichê 2.')"
                 >
                     ➡️ Guichê 2
                 </button>
 
+
             </div>
 
 
-            <!-- ================= CHAT ================= -->
+
+            <!-- STATUS -->
+
+            <div
+                id="firebase-status-atendente"
+                class="firebase-status"
+            >
+                🟡 Aguardando conexão com a sala...
+            </div>
+
+
+
+            <!-- CHAT -->
 
             <div
                 class="chat"
@@ -1862,11 +1724,13 @@ button {
 
                     <br>
 
-                    Aguardando conexão com paciente...
+                    Digite o código do atendimento
+                    para carregar a conversa.
 
                 </div>
 
             </div>
+
 
 
             <div class="chat-input">
@@ -1875,12 +1739,15 @@ button {
                     id="mensagem-atendente"
                     placeholder="Digite uma resposta..."
                     onkeydown="enterAtendente(event)"
+                    disabled
                 >
 
 
                 <button
                     class="btn-principal"
                     onclick="enviarAtendente()"
+                    id="btn-enviar-atendente"
+                    disabled
                 >
                     Transmitir
                 </button>
@@ -1890,7 +1757,8 @@ button {
         </main>
 
 
-        <!-- ================= TELEMETRIA ================= -->
+
+        <!-- TELEMETRIA -->
 
         <aside class="telemetria">
 
@@ -1901,27 +1769,31 @@ button {
                     Estado da conexão
                 </small>
 
+
                 <strong
-                    id="estado-atendente"
-                    style="color:#ef4444"
+                    id="estado-conexao"
+                    style="color:#f59e0b"
                 >
-                    🔴 Aguardando
+                    🟡 Aguardando
                 </strong>
 
             </div>
+
 
 
             <div class="tele-card">
 
                 <small>
-                    Paciente
+                    Atendimento
                 </small>
 
-                <strong id="paciente-id">
+
+                <strong id="paciente-atendimento">
                     Nenhum
                 </strong>
 
             </div>
+
 
 
             <div
@@ -1933,11 +1805,13 @@ button {
                     Solicitação
                 </small>
 
+
                 <strong id="status-solicitacao">
                     Nenhuma
                 </strong>
 
             </div>
+
 
 
             <button
@@ -1948,657 +1822,146 @@ button {
                 🚪 Sair
             </button>
 
+
         </aside>
+
 
     </div>
 
 </section>
 
 
+
 <!-- =====================================================
-     MODAL CÓDIGO
+     FIREBASE
 ===================================================== -->
 
-<div
-    class="modal"
-    id="modal-codigo"
->
-
-    <div class="modal-card">
-
-        <h2>
-            🔗 Conectar paciente
-        </h2>
-
-        <p>
-            Digite o código mostrado no celular do paciente.
-        </p>
+<script type="module">
 
 
-        <input
-            id="codigo-atendente"
-            maxlength="6"
-            placeholder="000000"
-        >
+/*
+=========================================================
+FIREBASE
+=========================================================
+*/
 
 
-        <button
-            class="btn"
-            onclick="conectarAtendente()"
-        >
-            Conectar
-        </button>
+import {
+
+    initializeApp
+
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
 
 
-        <br><br>
+import {
+
+    getFirestore,
+    collection,
+    addDoc,
+    query,
+    orderBy,
+    onSnapshot,
+    serverTimestamp,
+    doc,
+    setDoc,
+    getDoc
+
+} from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
 
 
-        <button
-            class="btn-cinza"
-            onclick="fecharModalCodigo()"
-        >
-            Cancelar
-        </button>
 
-    </div>
-
-</div>
-
-
-<script>
-
-/* =====================================================
-   CONFIGURAÇÃO FIREBASE
-=====================================================
-
-   COLOQUE AQUI AS INFORMAÇÕES DO SEU PROJETO FIREBASE.
-
-   Exemplo:
-
-   const firebaseConfig = {
-       apiKey: "xxxxx",
-       authDomain: "xxxxx.firebaseapp.com",
-       databaseURL: "https://xxxxx-default-rtdb.firebaseio.com",
-       projectId: "xxxxx",
-       storageBucket: "xxxxx.appspot.com",
-       messagingSenderId: "xxxxx",
-       appId: "xxxxx"
-   };
-
-===================================================== */
-
+/*
+=========================================================
+CONFIGURAÇÃO DO FIREBASE
+=========================================================
+*/
 
 const firebaseConfig = {
 
     apiKey:
-        "COLOQUE_SUA_API_KEY",
+        "AIzaSyBS1bkN1NA1iybKHdq10C3Elrnx5TBkZ5M",
 
     authDomain:
-        "SEU-PROJETO.firebaseapp.com",
-
-    databaseURL:
-        "https://SEU-PROJETO-default-rtdb.firebaseio.com",
+        "conecta-libras-b0650.firebaseapp.com",
 
     projectId:
-        "SEU-PROJETO",
+        "conecta-libras-b0650",
 
     storageBucket:
-        "SEU-PROJETO.appspot.com",
+        "conecta-libras-b0650.firebasestorage.app",
 
     messagingSenderId:
-        "COLOQUE_SEU_ID",
+        "870360766039",
 
     appId:
-        "COLOQUE_SEU_APP_ID"
+        "1:870360766039:web:60e8e7d6261e3cdd6c3512",
+
+    measurementId:
+        "G-PBM61KR9NC"
 
 };
 
 
-/* =====================================================
-   INICIALIZAR FIREBASE
-===================================================== */
 
-let firebaseAtivo = false;
+/*
+=========================================================
+INICIALIZA FIREBASE
+=========================================================
+*/
 
-let db = null;
+const app = initializeApp(firebaseConfig);
 
-let usuarioFirebase = null;
-
-
-try {
-
-    firebase.initializeApp(firebaseConfig);
-
-    db = firebase.database();
-
-    firebaseAtivo = true;
+const db = getFirestore(app);
 
 
-    firebase.auth()
-        .signInAnonymously()
-        .then(resultado => {
 
-            usuarioFirebase =
-                resultado.user;
+/*
+=========================================================
+VARIÁVEIS DO SISTEMA
+=========================================================
+*/
 
-            console.log(
-                "Firebase conectado."
-            );
 
-        })
-        .catch(erro => {
+let salaPaciente = null;
 
-            console.error(
-                "Erro Firebase:",
-                erro
-            );
+let salaAtendente = null;
 
-        });
+let cancelarListenerPaciente = null;
 
-}
-catch (erro) {
+let cancelarListenerAtendente = null;
 
-    console.warn(
-        "Firebase ainda não configurado."
-    );
+
+
+/*
+=========================================================
+GERAR CÓDIGO DO ATENDIMENTO
+=========================================================
+*/
+
+function gerarCodigoSala() {
+
+    const numero =
+        Math.floor(
+            1000 + Math.random() * 9000
+        );
+
+
+    return "CUIDAR-" + numero;
 
 }
 
 
-/* =====================================================
-   VARIÁVEIS
-===================================================== */
 
-let codigoSala = null;
+/*
+=========================================================
+COLOCAR MENSAGEM NA TELA DO PACIENTE
+=========================================================
+*/
 
-let tipoUsuario = null;
-
-let listenerMensagens = null;
-
-let listenerStatus = null;
-
-let listenerAjuda = null;
-
-let numeroFicha = 101;
-
-
-/* =====================================================
-   UTILIDADES
-===================================================== */
-
-function esconderTudo() {
-
-    document.getElementById(
-        "tela-inicial"
-    ).style.display = "none";
-
-
-    document.getElementById(
-        "tela-login"
-    ).style.display = "none";
-
-
-    document.getElementById(
-        "sistema-paciente"
-    ).style.display = "none";
-
-
-    document.getElementById(
-        "sistema-atendente"
-    ).style.display = "none";
-
-}
-
-
-/* =====================================================
-   VOLTAR
-===================================================== */
-
-function voltarInicio() {
-
-    desconectarListeners();
-
-    esconderTudo();
-
-    document.getElementById(
-        "tela-inicial"
-    ).style.display = "flex";
-
-}
-
-
-/* =====================================================
-   PACIENTE
-===================================================== */
-
-function entrarPaciente() {
-
-    esconderTudo();
-
-
-    document.getElementById(
-        "sistema-paciente"
-    ).style.display = "block";
-
-
-    tipoUsuario =
-        "paciente";
-
-
-    iniciarAtendimentoPaciente();
-
-}
-
-
-/* =====================================================
-   GERAR CÓDIGO
-===================================================== */
-
-function gerarCodigo() {
-
-    return Math.floor(
-        100000 +
-        Math.random() * 900000
-    ).toString();
-
-}
-
-
-/* =====================================================
-   INICIAR ATENDIMENTO PACIENTE
-===================================================== */
-
-async function iniciarAtendimentoPaciente() {
-
-    if (!firebaseAtivo) {
-
-        alert(
-            "Firebase ainda não configurado.\n\n" +
-            "Coloque as informações do Firebase no código."
-        );
-
-        return;
-
-    }
-
-
-    try {
-
-        await esperarFirebase();
-
-
-        codigoSala =
-            gerarCodigo();
-
-
-        document.getElementById(
-            "codigo-paciente"
-        ).textContent =
-            codigoSala;
-
-
-        document.getElementById(
-            "codigo-paciente-box"
-        ).style.display =
-            "block";
-
-
-        document.getElementById(
-            "conexao-paciente"
-        ).textContent =
-            "🟡 Aguardando atendente...";
-
-
-        document.getElementById(
-            "status-paciente"
-        ).textContent =
-            "🟡 Aguardando atendente";
-
-
-        await db
-            .ref("salas/" + codigoSala)
-            .set({
-
-                criadaEm:
-                    firebase.database.ServerValue.TIMESTAMP,
-
-                pacienteOnline:
-                    true,
-
-                atendenteOnline:
-                    false,
-
-                status:
-                    "aguardando"
-
-            });
-
-
-        ouvirSala();
-
-
-        adicionarMensagemPaciente(
-            "<b>Sistema</b><br>" +
-            "Seu código de atendimento é " +
-            "<strong>" +
-            codigoSala +
-            "</strong>." +
-            "<br><br>" +
-            "Informe esse código ao atendente.",
-            "sistema"
-        );
-
-    }
-    catch (erro) {
-
-        console.error(erro);
-
-        alert(
-            "Não foi possível iniciar o atendimento."
-        );
-
-    }
-
-}
-
-
-/* =====================================================
-   ESPERAR FIREBASE
-===================================================== */
-
-function esperarFirebase() {
-
-    return new Promise((resolve, reject) => {
-
-        let tentativas = 0;
-
-
-        const intervalo =
-            setInterval(() => {
-
-                if (usuarioFirebase) {
-
-                    clearInterval(intervalo);
-
-                    resolve();
-
-                }
-
-
-                tentativas++;
-
-
-                if (tentativas > 50) {
-
-                    clearInterval(intervalo);
-
-                    reject(
-                        new Error(
-                            "Firebase não conectado."
-                        )
-                    );
-
-                }
-
-            }, 100);
-
-    });
-
-}
-
-
-/* =====================================================
-   OUVIR SALA
-===================================================== */
-
-function ouvirSala() {
-
-    if (!codigoSala) return;
-
-
-    const sala =
-        db.ref(
-            "salas/" +
-            codigoSala
-        );
-
-
-    if (listenerStatus) {
-
-        sala.off(
-            "value",
-            listenerStatus
-        );
-
-    }
-
-
-    listenerStatus =
-        sala.on(
-            "value",
-            snapshot => {
-
-                const dados =
-                    snapshot.val();
-
-
-                if (!dados)
-                    return;
-
-
-                if (
-                    dados.atendenteOnline
-                ) {
-
-                    document.getElementById(
-                        "conexao-paciente"
-                    ).textContent =
-                        "🟢 Atendente conectado";
-
-
-                    document.getElementById(
-                        "status-paciente"
-                    ).textContent =
-                        "🟢 Atendente conectado";
-
-                }
-                else {
-
-                    document.getElementById(
-                        "conexao-paciente"
-                    ).textContent =
-                        "🟡 Aguardando atendente";
-
-                }
-
-            }
-        );
-
-
-    ouvirMensagens();
-
-}
-
-
-/* =====================================================
-   OUVIR MENSAGENS
-===================================================== */
-
-function ouvirMensagens() {
-
-    if (!codigoSala) return;
-
-
-    const mensagens =
-        db.ref(
-            "salas/" +
-            codigoSala +
-            "/mensagens"
-        );
-
-
-    if (listenerMensagens) {
-
-        mensagens.off(
-            "child_added",
-            listenerMensagens
-        );
-
-    }
-
-
-    listenerMensagens =
-        mensagens.on(
-            "child_added",
-            snapshot => {
-
-                const dados =
-                    snapshot.val();
-
-
-                if (!dados)
-                    return;
-
-
-                mostrarMensagemRemota(
-                    dados
-                );
-
-            }
-        );
-
-}
-
-
-/* =====================================================
-   EVITAR DUPLICAÇÃO
-===================================================== */
-
-const mensagensRecebidas =
-    new Set();
-
-
-function mostrarMensagemRemota(
-    dados
-) {
-
-    if (!dados.id)
-        return;
-
-
-    if (
-        mensagensRecebidas.has(
-            dados.id
-        )
-    )
-        return;
-
-
-    mensagensRecebidas.add(
-        dados.id
-    );
-
-
-    if (
-        dados.remetente ===
-        tipoUsuario
-    )
-        return;
-
-
-    if (
-        tipoUsuario ===
-        "paciente"
-    ) {
-
-        adicionarMensagemPaciente(
-            "<b>Atendente</b><br>" +
-            escaparHTML(
-                dados.texto
-            ),
-            "sistema"
-        );
-
-    }
-    else {
-
-        adicionarMensagemAtendente(
-            "<b>Paciente</b><br>" +
-            escaparHTML(
-                dados.texto
-            ),
-            "sistema"
-        );
-
-    }
-
-}
-
-
-/* =====================================================
-   ENVIAR MENSAGEM FIREBASE
-===================================================== */
-
-async function enviarMensagemOnline(
-    texto
-) {
-
-    if (
-        !firebaseAtivo ||
-        !codigoSala
-    ) {
-
-        alert(
-            "Você ainda não está conectado a um atendimento."
-        );
-
-        return false;
-
-    }
-
-
-    const mensagem = {
-
-        id:
-            Date.now() +
-            "_" +
-            Math.random()
-                .toString(36)
-                .substring(2),
-
-        remetente:
-            tipoUsuario,
-
-        texto:
-            texto,
-
-        timestamp:
-            firebase.database.ServerValue.TIMESTAMP
-
-    };
-
-
-    await db
-        .ref(
-            "salas/" +
-            codigoSala +
-            "/mensagens"
-        )
-        .push(mensagem);
-
-
-    return true;
-
-}
-
-
-/* =====================================================
-   CHAT PACIENTE
-===================================================== */
-
-function adicionarMensagemPaciente(
+function mostrarMensagemPaciente(
     texto,
-    tipo
+    remetente,
+    id = ""
 ) {
 
     const chat =
@@ -2607,24 +1970,47 @@ function adicionarMensagemPaciente(
         );
 
 
+    if (id && document.getElementById("msg-" + id)) {
+
+        return;
+
+    }
+
+
     const mensagem =
-        document.createElement(
-            "div"
-        );
+        document.createElement("div");
 
 
     mensagem.className =
         "mensagem " +
-        tipo;
+        (
+            remetente === "paciente"
+                ? "eu"
+                : "sistema"
+        );
+
+
+    if (id) {
+
+        mensagem.id = "msg-" + id;
+
+    }
+
+
+    const nome =
+        remetente === "paciente"
+            ? "Você"
+            : "Atendente";
 
 
     mensagem.innerHTML =
-        texto;
+        "<b>" +
+        nome +
+        "</b><br>" +
+        escaparHTML(texto);
 
 
-    chat.appendChild(
-        mensagem
-    );
+    chat.appendChild(mensagem);
 
 
     chat.scrollTop =
@@ -2633,11 +2019,321 @@ function adicionarMensagemPaciente(
 }
 
 
-/* =====================================================
-   ENVIAR PACIENTE
-===================================================== */
 
-async function enviarPaciente() {
+/*
+=========================================================
+COLOCAR MENSAGEM NA TELA DO ATENDENTE
+=========================================================
+*/
+
+function mostrarMensagemAtendente(
+    texto,
+    remetente,
+    id = ""
+) {
+
+    const chat =
+        document.getElementById(
+            "chat-atendente"
+        );
+
+
+    if (id && document.getElementById("at-" + id)) {
+
+        return;
+
+    }
+
+
+    const mensagem =
+        document.createElement("div");
+
+
+    mensagem.className =
+        "mensagem " +
+        (
+            remetente === "atendente"
+                ? "eu"
+                : "sistema"
+        );
+
+
+    if (id) {
+
+        mensagem.id =
+            "at-" + id;
+
+    }
+
+
+    const nome =
+        remetente === "atendente"
+            ? "Você"
+            : "Paciente";
+
+
+    mensagem.innerHTML =
+        "<b>" +
+        nome +
+        "</b><br>" +
+        escaparHTML(texto);
+
+
+    chat.appendChild(mensagem);
+
+
+    chat.scrollTop =
+        chat.scrollHeight;
+
+}
+
+
+
+/*
+=========================================================
+SEGURANÇA PARA TEXTO HTML
+=========================================================
+*/
+
+function escaparHTML(texto) {
+
+    const div =
+        document.createElement("div");
+
+    div.textContent = texto;
+
+    return div.innerHTML;
+
+}
+
+
+
+/*
+=========================================================
+CRIAR ATENDIMENTO DO PACIENTE
+=========================================================
+*/
+
+async function criarAtendimentoPaciente() {
+
+    try {
+
+        salaPaciente =
+            gerarCodigoSala();
+
+
+        /*
+        Cria o documento da sala
+        */
+
+        await setDoc(
+            doc(
+                db,
+                "atendimentos",
+                salaPaciente
+            ),
+            {
+
+                codigo:
+                    salaPaciente,
+
+                status:
+                    "aguardando",
+
+                criadoEm:
+                    serverTimestamp()
+
+            }
+        );
+
+
+        /*
+        Mostra o código na tela
+        */
+
+        document.getElementById(
+            "codigo-paciente"
+        ).textContent =
+            salaPaciente;
+
+
+        /*
+        Atualiza status
+        */
+
+        const status =
+            document.getElementById(
+                "firebase-status-paciente"
+            );
+
+
+        status.textContent =
+            "🟢 Conectado ao banco de dados";
+
+
+        status.classList.add(
+            "online"
+        );
+
+
+        /*
+        Começa a escutar mensagens
+        */
+
+        escutarMensagensPaciente();
+
+
+    } catch (erro) {
+
+        console.error(
+            "Erro Firebase:",
+            erro
+        );
+
+
+        document.getElementById(
+            "firebase-status-paciente"
+        ).textContent =
+            "🔴 Erro ao conectar ao banco de dados.";
+
+
+        alert(
+            "Não foi possível conectar ao sistema."
+        );
+
+    }
+
+}
+
+
+
+/*
+=========================================================
+ESCUTAR MENSAGENS DO PACIENTE
+=========================================================
+*/
+
+function escutarMensagensPaciente() {
+
+    if (!salaPaciente) {
+
+        return;
+
+    }
+
+
+    if (cancelarListenerPaciente) {
+
+        cancelarListenerPaciente();
+
+    }
+
+
+    const mensagensRef =
+        collection(
+            db,
+            "atendimentos",
+            salaPaciente,
+            "mensagens"
+        );
+
+
+    const consulta =
+        query(
+            mensagensRef,
+            orderBy(
+                "criadoEm",
+                "asc"
+            )
+        );
+
+
+    cancelarListenerPaciente =
+        onSnapshot(
+            consulta,
+            snapshot => {
+
+                snapshot.docChanges()
+                    .forEach(mudanca => {
+
+                        if (
+                            mudanca.type !==
+                            "added"
+                        ) {
+
+                            return;
+
+                        }
+
+
+                        const dados =
+                            mudanca.doc.data();
+
+
+                        /*
+                        Não mostra novamente
+                        as mensagens que já estão
+                        na tela.
+                        */
+
+                        if (
+                            dados.remetente ===
+                            "paciente"
+                        ) {
+
+                            return;
+
+                        }
+
+
+                        mostrarMensagemPaciente(
+
+                            dados.texto,
+
+                            "atendente",
+
+                            mudanca.doc.id
+
+                        );
+
+                    });
+
+            },
+
+            erro => {
+
+                console.error(
+                    "Erro ao escutar mensagens:",
+                    erro
+                );
+
+            }
+
+        );
+
+}
+
+
+
+/*
+=========================================================
+ENVIAR MENSAGEM DO PACIENTE
+=========================================================
+*/
+
+window.enviarPaciente =
+async function() {
+
+    if (!salaPaciente) {
+
+        alert(
+            "O atendimento ainda não foi conectado."
+        );
+
+        return;
+
+    }
+
 
     const campo =
         document.getElementById(
@@ -2649,35 +2345,478 @@ async function enviarPaciente() {
         campo.value.trim();
 
 
-    if (!texto)
+    if (!texto) {
+
         return;
 
-
-    adicionarMensagemPaciente(
-        escaparHTML(texto),
-        "eu"
-    );
+    }
 
 
-    campo.value = "";
+    try {
+
+        await addDoc(
+
+            collection(
+                db,
+                "atendimentos",
+                salaPaciente,
+                "mensagens"
+            ),
+
+            {
+
+                texto:
+                    texto,
+
+                remetente:
+                    "paciente",
+
+                criadoEm:
+                    serverTimestamp()
+
+            }
+
+        );
 
 
-    await enviarMensagemOnline(
-        texto
-    );
+        campo.value = "";
+
+
+    } catch (erro) {
+
+        console.error(
+            erro
+        );
+
+
+        alert(
+            "Não foi possível enviar a mensagem."
+        );
+
+    }
+
+};
+
+
+
+/*
+=========================================================
+ENTRAR NA SALA COMO ATENDENTE
+=========================================================
+*/
+
+window.entrarNaSalaAtendente =
+async function() {
+
+    const campo =
+        document.getElementById(
+            "codigo-atendente"
+        );
+
+
+    const codigo =
+        campo.value
+            .trim()
+            .toUpperCase();
+
+
+    if (!codigo) {
+
+        alert(
+            "Digite o código do atendimento."
+        );
+
+        return;
+
+    }
+
+
+    try {
+
+        const salaRef =
+            doc(
+                db,
+                "atendimentos",
+                codigo
+            );
+
+
+        const sala =
+            await getDoc(
+                salaRef
+            );
+
+
+        if (!sala.exists()) {
+
+            alert(
+                "Atendimento não encontrado."
+            );
+
+            return;
+
+        }
+
+
+        salaAtendente =
+            codigo;
+
+
+        /*
+        Atualiza status da sala
+        */
+
+        await setDoc(
+
+            salaRef,
+
+            {
+
+                status:
+                    "em_atendimento",
+
+                atendente:
+                    "marcelo",
+
+                atendenteConectadoEm:
+                    serverTimestamp()
+
+            },
+
+            {
+                merge: true
+            }
+
+        );
+
+
+        /*
+        Interface
+        */
+
+        document.getElementById(
+            "area-conectar"
+        ).style.display =
+            "none";
+
+
+        document.getElementById(
+            "titulo-atendimento"
+        ).innerHTML =
+            "🟢 Paciente conectado";
+
+
+        document.getElementById(
+            "paciente-atendimento"
+        ).textContent =
+            codigo;
+
+
+        document.getElementById(
+            "estado-conexao"
+        ).innerHTML =
+            "🟢 Em conversa";
+
+
+        document.getElementById(
+            "estado-conexao"
+        ).style.color =
+            "#10b981";
+
+
+        document.getElementById(
+            "firebase-status-atendente"
+        ).textContent =
+            "🟢 Conectado ao atendimento";
+
+
+        document.getElementById(
+            "firebase-status-atendente"
+        ).classList.add(
+            "online"
+        );
+
+
+        document.getElementById(
+            "mensagem-atendente"
+        ).disabled =
+            false;
+
+
+        document.getElementById(
+            "btn-enviar-atendente"
+        ).disabled =
+            false;
+
+
+        /*
+        Escutar mensagens
+        */
+
+        escutarMensagensAtendente();
+
+
+        alert(
+            "Atendimento conectado com sucesso!"
+        );
+
+
+    } catch (erro) {
+
+        console.error(
+            erro
+        );
+
+
+        alert(
+            "Erro ao entrar no atendimento."
+        );
+
+    }
+
+};
+
+
+
+/*
+=========================================================
+ESCUTAR MENSAGENS DO ATENDENTE
+=========================================================
+*/
+
+function escutarMensagensAtendente() {
+
+    if (!salaAtendente) {
+
+        return;
+
+    }
+
+
+    if (cancelarListenerAtendente) {
+
+        cancelarListenerAtendente();
+
+    }
+
+
+    const mensagensRef =
+        collection(
+            db,
+            "atendimentos",
+            salaAtendente,
+            "mensagens"
+        );
+
+
+    const consulta =
+        query(
+            mensagensRef,
+            orderBy(
+                "criadoEm",
+                "asc"
+            )
+        );
+
+
+    cancelarListenerAtendente =
+        onSnapshot(
+
+            consulta,
+
+            snapshot => {
+
+                snapshot.docChanges()
+                    .forEach(mudanca => {
+
+                        if (
+                            mudanca.type !==
+                            "added"
+                        ) {
+
+                            return;
+
+                        }
+
+
+                        const dados =
+                            mudanca.doc.data();
+
+
+                        /*
+                        O atendente não precisa
+                        receber a própria mensagem.
+                        */
+
+                        if (
+                            dados.remetente ===
+                            "atendente"
+                        ) {
+
+                            return;
+
+                        }
+
+
+                        mostrarMensagemAtendente(
+
+                            dados.texto,
+
+                            "paciente",
+
+                            mudanca.doc.id
+
+                        );
+
+                    });
+
+            },
+
+            erro => {
+
+                console.error(
+                    erro
+                );
+
+            }
+
+        );
 
 }
 
 
-/* =====================================================
-   ENTER PACIENTE
-===================================================== */
 
-function enterPaciente(event) {
+/*
+=========================================================
+ENVIAR MENSAGEM DO ATENDENTE
+=========================================================
+*/
+
+window.enviarAtendente =
+async function() {
+
+    if (!salaAtendente) {
+
+        alert(
+            "Entre primeiro em um atendimento."
+        );
+
+        return;
+
+    }
+
+
+    const campo =
+        document.getElementById(
+            "mensagem-atendente"
+        );
+
+
+    const texto =
+        campo.value.trim();
+
+
+    if (!texto) {
+
+        return;
+
+    }
+
+
+    try {
+
+        await addDoc(
+
+            collection(
+                db,
+                "atendimentos",
+                salaAtendente,
+                "mensagens"
+            ),
+
+            {
+
+                texto:
+                    texto,
+
+                remetente:
+                    "atendente",
+
+                criadoEm:
+                    serverTimestamp()
+
+            }
+
+        );
+
+
+        campo.value = "";
+
+
+    } catch (erro) {
+
+        console.error(
+            erro
+        );
+
+
+        alert(
+            "Não foi possível transmitir a mensagem."
+        );
+
+    }
+
+};
+
+
+
+/*
+=========================================================
+MACRO DO ATENDENTE
+=========================================================
+*/
+
+window.enviarMacro =
+function(texto) {
+
+    const campo =
+        document.getElementById(
+            "mensagem-atendente"
+        );
+
+
+    if (campo.disabled) {
+
+        alert(
+            "Entre primeiro em um atendimento."
+        );
+
+        return;
+
+    }
+
+
+    campo.value =
+        texto;
+
+
+    enviarAtendente();
+
+};
+
+
+
+/*
+=========================================================
+TECLA ENTER PACIENTE
+=========================================================
+*/
+
+window.enterPaciente =
+function(event) {
 
     if (
-        event.key ===
-        "Enter"
+        event.key === "Enter"
     ) {
 
         event.preventDefault();
@@ -2686,14 +2825,268 @@ function enterPaciente(event) {
 
     }
 
+};
+
+
+
+/*
+=========================================================
+TECLA ENTER ATENDENTE
+=========================================================
+*/
+
+window.enterAtendente =
+function(event) {
+
+    if (
+        event.key === "Enter"
+    ) {
+
+        event.preventDefault();
+
+        enviarAtendente();
+
+    }
+
+};
+
+
+
+/*
+=========================================================
+AJUDA PRESENCIAL
+=========================================================
+*/
+
+window.solicitarAjuda =
+async function() {
+
+    if (!salaPaciente) {
+
+        alert(
+            "Atendimento ainda não iniciado."
+        );
+
+        return;
+
+    }
+
+
+    try {
+
+        await addDoc(
+
+            collection(
+                db,
+                "atendimentos",
+                salaPaciente,
+                "mensagens"
+            ),
+
+            {
+
+                texto:
+                    "🚨 O paciente solicitou ajuda presencial.",
+
+                remetente:
+                    "paciente",
+
+                tipo:
+                    "alerta",
+
+                criadoEm:
+                    serverTimestamp()
+
+            }
+
+        );
+
+
+        await setDoc(
+
+            doc(
+                db,
+                "atendimentos",
+                salaPaciente
+            ),
+
+            {
+
+                solicitacao:
+                    "AJUDA_PRESENCIAL",
+
+                atualizadoEm:
+                    serverTimestamp()
+
+            },
+
+            {
+                merge: true
+            }
+
+        );
+
+
+        alert(
+            "🚨 Solicitação enviada!\n\nUm profissional foi acionado."
+        );
+
+
+        abrirPagina(
+            "pagina-inicio"
+        );
+
+
+    } catch (erro) {
+
+        console.error(
+            erro
+        );
+
+
+        alert(
+            "Não foi possível enviar a solicitação."
+        );
+
+    }
+
+};
+
+
+
+/*
+=========================================================
+INICIAR SISTEMA DO PACIENTE
+=========================================================
+*/
+
+window.entrarPaciente =
+function() {
+
+    esconderTudo();
+
+
+    document.getElementById(
+        "sistema-paciente"
+    ).style.display =
+        "block";
+
+
+    /*
+    Cria o atendimento somente
+    uma vez nesta abertura.
+    */
+
+    if (!salaPaciente) {
+
+        criarAtendimentoPaciente();
+
+    }
+
+};
+
+
+
+/*
+=========================================================
+NAVEGAÇÃO
+=========================================================
+*/
+
+window.abrirPagina =
+function(id) {
+
+    document.querySelectorAll(
+        ".pagina"
+    )
+    .forEach(
+        pagina =>
+            pagina.classList.remove(
+                "ativa"
+            )
+    );
+
+
+    const pagina =
+        document.getElementById(id);
+
+
+    if (pagina) {
+
+        pagina.classList.add(
+            "ativa"
+        );
+
+    }
+
+};
+
+
+
+/*
+=========================================================
+ESCONDER TUDO
+=========================================================
+*/
+
+function esconderTudo() {
+
+    document.getElementById(
+        "tela-inicial"
+    ).style.display =
+        "none";
+
+
+    document.getElementById(
+        "tela-login"
+    ).style.display =
+        "none";
+
+
+    document.getElementById(
+        "sistema-paciente"
+    ).style.display =
+        "none";
+
+
+    document.getElementById(
+        "sistema-atendente"
+    ).style.display =
+        "none";
+
 }
 
 
-/* =====================================================
-   LOGIN
-===================================================== */
 
-function abrirLogin() {
+/*
+=========================================================
+VOLTAR INÍCIO
+=========================================================
+*/
+
+window.voltarInicio =
+function() {
+
+    esconderTudo();
+
+
+    document.getElementById(
+        "tela-inicial"
+    ).style.display =
+        "flex";
+
+};
+
+
+
+/*
+=========================================================
+LOGIN
+=========================================================
+*/
+
+window.abrirLogin =
+function() {
 
     esconderTudo();
 
@@ -2708,24 +3101,39 @@ function abrirLogin() {
         "usuario"
     ).focus();
 
-}
+};
 
 
-function loginEnter(event) {
+
+/*
+=========================================================
+LOGIN ENTER
+=========================================================
+*/
+
+window.loginEnter =
+function(event) {
 
     if (
-        event.key ===
-        "Enter"
+        event.key === "Enter"
     ) {
 
         fazerLogin();
 
     }
 
-}
+};
 
 
-function fazerLogin() {
+
+/*
+=========================================================
+FAZER LOGIN
+=========================================================
+*/
+
+window.fazerLogin =
+function() {
 
     const usuario =
         document.getElementById(
@@ -2746,21 +3154,29 @@ function fazerLogin() {
 
 
     /*
-       LOGIN DEMONSTRAÇÃO
+    LOGIN DEMONSTRAÇÃO
 
-       Usuário:
-       marcelo
+    Usuário:
+    marcelo
 
-       Senha:
-       123
+    Senha:
+    123
+
+    Para produção, troque isso
+    por Firebase Authentication.
     */
 
 
     if (
+
         usuario.toLowerCase() ===
-            "marcelo" &&
+        "marcelo"
+
+        &&
+
         senha ===
-            "123"
+        "123"
+
     ) {
 
         erro.style.display =
@@ -2776,14 +3192,7 @@ function fazerLogin() {
             "block";
 
 
-        tipoUsuario =
-            "atendente";
-
-
-        limparChatAtendente();
-
-    }
-    else {
+    } else {
 
         erro.style.display =
             "block";
@@ -2791,114 +3200,31 @@ function fazerLogin() {
 
         document.getElementById(
             "senha"
-        ).value = "";
+        ).value =
+            "";
 
     }
 
-}
+};
 
 
-/* =====================================================
-   LIMPAR CHAT ATENDENTE
-===================================================== */
 
-function limparChatAtendente() {
+/*
+=========================================================
+ENCERRAR ATENDIMENTO
+=========================================================
+*/
 
-    const chat =
-        document.getElementById(
-            "chat-atendente"
-        );
+let numeroFicha = 101;
 
 
-    chat.innerHTML = `
+window.encerrarAtendimento =
+async function() {
 
-        <div class="mensagem sistema">
-
-            <b>Sistema</b><br>
-
-            Aguardando conexão com paciente...
-
-        </div>
-
-    `;
-
-}
-
-
-/* =====================================================
-   MODAL
-===================================================== */
-
-function abrirModalCodigo() {
-
-    document.getElementById(
-        "modal-codigo"
-    ).style.display =
-        "flex";
-
-
-    document.getElementById(
-        "codigo-atendente"
-    ).value = "";
-
-
-    setTimeout(() => {
-
-        document.getElementById(
-            "codigo-atendente"
-        ).focus();
-
-    }, 100);
-
-}
-
-
-function fecharModalCodigo() {
-
-    document.getElementById(
-        "modal-codigo"
-    ).style.display =
-        "none";
-
-}
-
-
-/* =====================================================
-   CONECTAR ATENDENTE
-===================================================== */
-
-async function conectarAtendente() {
-
-    const campo =
-        document.getElementById(
-            "codigo-atendente"
-        );
-
-
-    const codigo =
-        campo.value
-            .trim()
-            .replace(/\D/g, "");
-
-
-    if (
-        codigo.length !==
-        6
-    ) {
+    if (!salaAtendente) {
 
         alert(
-            "Digite um código de 6 números."
-        );
-
-        return;
-
-    }
-
-
-    if (!firebaseAtivo) {
-
-        alert(
-            "Firebase ainda não configurado."
+            "Nenhum atendimento conectado."
         );
 
         return;
@@ -2908,457 +3234,29 @@ async function conectarAtendente() {
 
     try {
 
-        await esperarFirebase();
-
-
-        const referencia =
-            db.ref(
-                "salas/" +
-                codigo
-            );
-
-
-        const snapshot =
-            await referencia.once(
-                "value"
-            );
-
-
-        if (!snapshot.exists()) {
-
-            alert(
-                "Atendimento não encontrado.\n\n" +
-                "Confira o código informado pelo paciente."
-            );
-
-            return;
-
-        }
-
-
-        codigoSala =
-            codigo;
-
-
-        tipoUsuario =
-            "atendente";
-
-
-        await referencia.update({
-
-            atendenteOnline:
-                true,
-
-            status:
-                "em_atendimento"
-
-        });
-
-
-        fecharModalCodigo();
-
-
-        document.getElementById(
-            "box-conectar"
-        ).style.display =
-            "none";
-
-
-        document.getElementById(
-            "titulo-conexao"
-        ).textContent =
-            "🟢 Paciente conectado";
-
-
-        document.getElementById(
-            "numero-atendimento"
-        ).textContent =
-            "Atendimento #" +
-            codigo;
-
-
-        document.getElementById(
-            "estado-atendente"
-        ).textContent =
-            "🟢 Em conversa";
-
-
-        document.getElementById(
-            "estado-atendente"
-        ).style.color =
-            "#10b981";
-
-
-        document.getElementById(
-            "paciente-id"
-        ).textContent =
-            "#" +
-            codigo;
-
-
-        adicionarMensagemAtendente(
-            "<b>Sistema</b><br>" +
-            "Paciente conectado com sucesso.",
-            "sistema"
-        );
-
-
-        ouvirSala();
-
-
-    }
-    catch (erro) {
-
-        console.error(erro);
-
-        alert(
-            "Erro ao conectar ao atendimento."
-        );
-
-    }
-
-}
-
-
-/* =====================================================
-   CHAT ATENDENTE
-===================================================== */
-
-function adicionarMensagemAtendente(
-    texto,
-    tipo
-) {
-
-    const chat =
-        document.getElementById(
-            "chat-atendente"
-        );
-
-
-    const mensagem =
-        document.createElement(
-            "div"
-        );
-
-
-    mensagem.className =
-        "mensagem " +
-        tipo;
-
-
-    mensagem.innerHTML =
-        texto;
-
-
-    chat.appendChild(
-        mensagem
-    );
-
-
-    chat.scrollTop =
-        chat.scrollHeight;
-
-}
-
-
-/* =====================================================
-   ENVIAR ATENDENTE
-===================================================== */
-
-async function enviarAtendente() {
-
-    const campo =
-        document.getElementById(
-            "mensagem-atendente"
-        );
-
-
-    const texto =
-        campo.value.trim();
-
-
-    if (!texto)
-        return;
-
-
-    if (!codigoSala) {
-
-        alert(
-            "Primeiro conecte-se a um paciente."
-        );
-
-        return;
-
-    }
-
-
-    adicionarMensagemAtendente(
-        "<b>Atendente</b><br>" +
-        escaparHTML(texto),
-        "eu"
-    );
-
-
-    campo.value = "";
-
-
-    await enviarMensagemOnline(
-        texto
-    );
-
-}
-
-
-/* =====================================================
-   ENTER ATENDENTE
-===================================================== */
-
-function enterAtendente(event) {
-
-    if (
-        event.key ===
-        "Enter"
-    ) {
-
-        event.preventDefault();
-
-        enviarAtendente();
-
-    }
-
-}
-
-
-/* =====================================================
-   MACROS
-===================================================== */
-
-function enviarMacro(texto) {
-
-    if (!codigoSala) {
-
-        alert(
-            "Conecte-se primeiro a um paciente."
-        );
-
-        return;
-
-    }
-
-
-    document.getElementById(
-        "mensagem-atendente"
-    ).value =
-        texto;
-
-
-    enviarAtendente();
-
-}
-
-
-/* =====================================================
-   AJUDA PRESENCIAL
-===================================================== */
-
-async function solicitarAjuda() {
-
-    if (!codigoSala) {
-
-        alert(
-            "O atendimento ainda não está conectado."
-        );
-
-        return;
-
-    }
-
-
-    await db
-        .ref(
-            "salas/" +
-            codigoSala +
-            "/ajuda"
-        )
-        .set({
-
-            solicitada:
-                true,
-
-            timestamp:
-                firebase.database.ServerValue.TIMESTAMP
-
-        });
-
-
-    alert(
-        "🚨 Solicitação enviada!\n\n" +
-        "Um profissional foi acionado."
-    );
-
-
-    abrirPagina(
-        "pagina-inicio"
-    );
-
-}
-
-
-/* =====================================================
-   OUVIR PEDIDO DE AJUDA
-===================================================== */
-
-function ouvirAjuda() {
-
-    if (!codigoSala)
-        return;
-
-
-    const referencia =
-        db.ref(
-            "salas/" +
-            codigoSala +
-            "/ajuda"
-        );
-
-
-    if (listenerAjuda) {
-
-        referencia.off(
-            "value",
-            listenerAjuda
-        );
-
-    }
-
-
-    listenerAjuda =
-        referencia.on(
-            "value",
-            snapshot => {
-
-                const dados =
-                    snapshot.val();
-
-
-                if (
-                    dados &&
-                    dados.solicitada &&
-                    tipoUsuario ===
-                        "atendente"
-                ) {
-
-                    document.getElementById(
-                        "status-solicitacao"
-                    ).textContent =
-                        "🚨 AJUDA SOLICITADA";
-
-
-                    document.getElementById(
-                        "status-solicitacao"
-                    ).style.color =
-                        "#ef4444";
-
-
-                    adicionarMensagemAtendente(
-                        "🚨 <b>ALERTA</b><br>" +
-                        "O paciente solicitou ajuda presencial.",
-                        "sistema"
-                    );
-
-                }
-
-            }
-        );
-
-}
-
-
-/* =====================================================
-   ABRIR PÁGINA
-===================================================== */
-
-function abrirPagina(id) {
-
-    document
-        .querySelectorAll(
-            ".pagina"
-        )
-        .forEach(
-            p =>
-                p.classList.remove(
-                    "ativa"
-                )
-        );
-
-
-    document
-        .getElementById(id)
-        .classList.add(
-            "ativa"
-        );
-
-}
-
-
-/* =====================================================
-   VÍDEO
-===================================================== */
-
-function iniciarVideo() {
-
-    alert(
-        "📹 A chamada de vídeo será adicionada nesta etapa.\n\n" +
-        "O chat entre os dois celulares já está funcionando pelo Firebase."
-    );
-
-}
-
-
-/* =====================================================
-   ENCERRAR ATENDIMENTO
-===================================================== */
-
-async function encerrarAtendimento() {
-
-    if (!codigoSala) {
-
-        alert(
-            "Nenhum paciente conectado."
-        );
-
-        return;
-
-    }
-
-
-    if (
-        confirm(
-            "Deseja realmente concluir este atendimento?"
-        ) === false
-    ) {
-
-        return;
-
-    }
-
-
-    try {
-
-        await db
-            .ref(
-                "salas/" +
-                codigoSala
-            )
-            .update({
+        await setDoc(
+
+            doc(
+                db,
+                "atendimentos",
+                salaAtendente
+            ),
+
+            {
 
                 status:
                     "finalizado",
 
-                atendenteOnline:
-                    false
+                finalizadoEm:
+                    serverTimestamp()
 
-            });
+            },
+
+            {
+                merge: true
+            }
+
+        );
 
 
         const historico =
@@ -3373,8 +3271,11 @@ async function encerrarAtendimento() {
             );
 
 
-        if (vazio)
+        if (vazio) {
+
             vazio.remove();
+
+        }
 
 
         const item =
@@ -3390,7 +3291,7 @@ async function encerrarAtendimento() {
         item.innerHTML = `
 
             <strong>
-                Ficha #${codigoSala}
+                Atendimento ${salaAtendente}
             </strong>
 
             <br>
@@ -3412,10 +3313,7 @@ async function encerrarAtendimento() {
         );
 
 
-        adicionarMensagemAtendente(
-            "✅ Atendimento finalizado.",
-            "sistema"
-        );
+        numeroFicha++;
 
 
         alert(
@@ -3423,55 +3321,70 @@ async function encerrarAtendimento() {
         );
 
 
-        desconectarListeners();
-
-
-        codigoSala =
+        salaAtendente =
             null;
 
 
+        if (
+            cancelarListenerAtendente
+        ) {
+
+            cancelarListenerAtendente();
+
+            cancelarListenerAtendente =
+                null;
+
+        }
+
+
         document.getElementById(
-            "box-conectar"
+            "area-conectar"
         ).style.display =
             "block";
 
 
         document.getElementById(
-            "titulo-conexao"
-        ).textContent =
-            "🔴 Nenhum paciente conectado";
+            "codigo-atendente"
+        ).value =
+            "";
 
 
         document.getElementById(
-            "numero-atendimento"
-        ).textContent =
-            "Aguardando código";
+            "mensagem-atendente"
+        ).disabled =
+            true;
 
 
         document.getElementById(
-            "estado-atendente"
-        ).textContent =
-            "🔴 Aguardando";
+            "btn-enviar-atendente"
+        ).disabled =
+            true;
 
 
         document.getElementById(
-            "estado-atendente"
+            "titulo-atendimento"
+        ).innerHTML =
+            "🟡 Aguardando paciente";
+
+
+        document.getElementById(
+            "estado-conexao"
+        ).innerHTML =
+            "🟡 Aguardando";
+
+
+        document.getElementById(
+            "estado-conexao"
         ).style.color =
-            "#ef4444";
+            "#f59e0b";
 
 
-        document.getElementById(
-            "paciente-id"
-        ).textContent =
-            "Nenhum";
+    } catch (erro) {
 
+        console.error(
+            erro
+        );
 
-        limparChatAtendente();
-
-    }
-    catch (erro) {
-
-        console.error(erro);
 
         alert(
             "Erro ao finalizar atendimento."
@@ -3479,165 +3392,58 @@ async function encerrarAtendimento() {
 
     }
 
-}
+};
 
 
-/* =====================================================
-   SAIR ATENDENTE
-===================================================== */
 
-async function sairAtendente() {
+/*
+=========================================================
+SAIR ATENDENTE
+=========================================================
+*/
 
-    if (
-        codigoSala &&
-        db
-    ) {
-
-        try {
-
-            await db
-                .ref(
-                    "salas/" +
-                    codigoSala
-                )
-                .update({
-
-                    atendenteOnline:
-                        false
-
-                });
-
-        }
-        catch (erro) {
-
-            console.error(erro);
-
-        }
-
-    }
-
-
-    desconectarListeners();
-
+window.sairAtendente =
+function() {
 
     document.getElementById(
         "usuario"
-    ).value = "";
+    ).value =
+        "";
 
 
     document.getElementById(
         "senha"
-    ).value = "";
+    ).value =
+        "";
 
 
-    codigoSala =
+    if (
+        cancelarListenerAtendente
+    ) {
+
+        cancelarListenerAtendente();
+
+        cancelarListenerAtendente =
+            null;
+
+    }
+
+
+    salaAtendente =
         null;
 
 
     voltarInicio();
 
-}
+};
 
 
-/* =====================================================
-   DESCONECTAR LISTENERS
-===================================================== */
 
-function desconectarListeners() {
-
-    if (
-        !db ||
-        !codigoSala
-    )
-        return;
-
-
-    const sala =
-        db.ref(
-            "salas/" +
-            codigoSala
-        );
-
-
-    if (listenerMensagens) {
-
-        sala
-            .child("mensagens")
-            .off(
-                "child_added",
-                listenerMensagens
-            );
-
-        listenerMensagens =
-            null;
-
-    }
-
-
-    if (listenerStatus) {
-
-        sala.off(
-            "value",
-            listenerStatus
-        );
-
-        listenerStatus =
-            null;
-
-    }
-
-
-    if (listenerAjuda) {
-
-        sala
-            .child("ajuda")
-            .off(
-                "value",
-                listenerAjuda
-            );
-
-        listenerAjuda =
-            null;
-
-    }
-
-}
-
-
-/* =====================================================
-   SEGURANÇA HTML
-===================================================== */
-
-function escaparHTML(texto) {
-
-    return texto
-        .replace(
-            /&/g,
-            "&amp;"
-        )
-        .replace(
-            /</g,
-            "&lt;"
-        )
-        .replace(
-            />/g,
-            "&gt;"
-        )
-        .replace(
-            /"/g,
-            "&quot;"
-        )
-        .replace(
-            /'/g,
-            "&#039;"
-        );
-
-}
-
-
-/* =====================================================
-   INICIALIZAÇÃO
-===================================================== */
+/*
+=========================================================
+INICIALIZAÇÃO
+=========================================================
+*/
 
 esconderTudo();
 
@@ -3649,6 +3455,7 @@ document.getElementById(
 
 
 </script>
+
 
 </body>
 
