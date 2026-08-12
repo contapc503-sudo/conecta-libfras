@@ -1,1272 +1,987 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Hospital Cuidar - Conecta Libras</title>
+<title>Hospital Cuidar - Acessibilidade</title>
 
 <style>
-
 :root {
-    --primary:#0ea5e9;
-    --primary-dark:#0284c7;
-    --success:#10b981;
-    --danger:#ef4444;
-    --bg:#f1f5f9;
-    --white:#fff;
-    --text:#1e293b;
-    --muted:#64748b;
-    --border:#e2e8f0;
+    --bg: #f1f5f9;
+    --white: #ffffff;
+    --primary: #0ea5e9;
+    --primary-dark: #0284c7;
+    --success: #10b981;
+    --danger: #ef4444;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+    --radius: 16px;
 }
 
 * {
-    box-sizing:border-box;
-    margin:0;
-    padding:0;
-    font-family:Arial,sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
 }
 
 body {
-    background:var(--bg);
-    color:var(--text);
-    min-height:100vh;
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--text);
 }
 
-/* =========================
+/* ================================
    TELA INICIAL
-========================= */
+================================ */
 
-#telaInicial {
-    min-height:100vh;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    padding:20px;
+#tela-inicial {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
 }
 
-.containerInicial {
-    width:100%;
-    max-width:800px;
-    text-align:center;
+.selecao {
+    width: 100%;
+    max-width: 850px;
+    text-align: center;
 }
 
 .logo {
-    font-size:60px;
+    font-size: 50px;
+    margin-bottom: 10px;
 }
 
-.containerInicial h1 {
-    font-size:32px;
-    margin:10px 0;
+.selecao h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
 }
 
-.containerInicial p {
-    color:var(--muted);
-    margin-bottom:30px;
+.selecao p {
+    color: var(--muted);
+    margin-bottom: 35px;
 }
 
 .opcoes {
-    display:grid;
-    grid-template-columns:1fr 1fr;
-    gap:20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
 }
 
 .opcao {
-    background:white;
-    border:2px solid var(--border);
-    border-radius:20px;
-    padding:40px 20px;
-    cursor:pointer;
-    transition:.2s;
-    box-shadow:0 10px 30px rgba(0,0,0,.05);
+    background: white;
+    border: 2px solid var(--border);
+    border-radius: 22px;
+    padding: 40px 25px;
+    cursor: pointer;
+    transition: .25s;
+    box-shadow: 0 10px 30px rgba(0,0,0,.05);
 }
 
 .opcao:hover {
-    border-color:var(--primary);
-    transform:translateY(-4px);
+    transform: translateY(-5px);
+    border-color: var(--primary);
+    box-shadow: 0 15px 35px rgba(14,165,233,.15);
 }
 
 .opcao .icone {
-    font-size:55px;
-    margin-bottom:15px;
+    font-size: 55px;
+    margin-bottom: 15px;
 }
 
-.opcao p {
-    margin-top:8px;
-    font-size:14px;
+.opcao h2 {
+    margin-bottom: 8px;
 }
 
-/* =========================
+.opcao span {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* ================================
    LOGIN
-========================= */
+================================ */
 
-#telaLogin {
-    display:none;
-    min-height:100vh;
-    align-items:center;
-    justify-content:center;
-    padding:20px;
+#tela-login {
+    min-height: 100vh;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
 }
 
 .login {
-    width:100%;
-    max-width:400px;
-    background:white;
-    padding:35px;
-    border-radius:20px;
-    box-shadow:0 15px 40px rgba(0,0,0,.08);
+    background: white;
+    width: 100%;
+    max-width: 420px;
+    padding: 35px;
+    border-radius: 22px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.08);
+}
+
+.login-logo {
+    text-align: center;
+    font-size: 45px;
+    margin-bottom: 10px;
 }
 
 .login h2 {
-    text-align:center;
-    margin-bottom:8px;
+    text-align: center;
+    margin-bottom: 8px;
 }
 
-.login > p {
-    text-align:center;
-    color:var(--muted);
-    margin-bottom:25px;
+.login p {
+    text-align: center;
+    color: var(--muted);
+    margin-bottom: 25px;
 }
 
 .campo {
-    margin-bottom:15px;
+    margin-bottom: 17px;
 }
 
 .campo label {
-    display:block;
-    font-size:13px;
-    font-weight:bold;
-    margin-bottom:6px;
+    display: block;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 7px;
 }
 
 .campo input {
-    width:100%;
-    padding:14px;
-    border:1px solid var(--border);
-    border-radius:10px;
-    outline:none;
+    width: 100%;
+    padding: 14px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    outline: none;
+    font-size: 15px;
+}
+
+.campo input:focus {
+    border-color: var(--primary);
 }
 
 .btn {
-    width:100%;
-    padding:14px;
-    border:none;
-    border-radius:10px;
-    background:var(--primary);
-    color:white;
-    font-weight:bold;
-    cursor:pointer;
-    margin-top:8px;
+    width: 100%;
+    padding: 14px;
+    border: 0;
+    border-radius: 10px;
+    background: var(--primary);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
 }
 
 .btn:hover {
-    background:var(--primary-dark);
+    background: var(--primary-dark);
 }
 
 .btn-voltar {
-    background:#e2e8f0;
-    color:var(--text);
+    margin-top: 10px;
+    background: #e2e8f0;
+    color: var(--text);
 }
 
 .erro {
-    display:none;
-    background:#fee2e2;
-    color:#b91c1c;
-    padding:12px;
-    border-radius:10px;
-    margin-bottom:15px;
-    text-align:center;
-    font-size:13px;
+    display: none;
+    background: #fee2e2;
+    color: #b91c1c;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    font-size: 13px;
+    text-align: center;
 }
 
-/* =========================
+/* ================================
+   SISTEMAS
+================================ */
+
+#sistema-paciente,
+#sistema-atendente {
+    display: none;
+    min-height: 100vh;
+}
+
+/* ================================
    PACIENTE
-========================= */
+================================ */
 
-#paciente {
-    display:none;
+.paciente-header {
+    background: white;
+    border-bottom: 1px solid var(--border);
+    padding: 18px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
-.header {
-    background:white;
-    border-bottom:1px solid var(--border);
-    padding:18px 25px;
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
+.paciente-header strong {
+    font-size: 18px;
 }
 
 .status {
-    color:var(--success);
-    font-size:13px;
-    font-weight:bold;
+    font-size: 12px;
+    color: var(--success);
+    font-weight: bold;
 }
 
 .paciente {
-    max-width:700px;
-    margin:35px auto;
-    padding:20px;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.paciente h2 {
+    margin-bottom: 8px;
+}
+
+.paciente-sub {
+    color: var(--muted);
+    margin-bottom: 25px;
 }
 
 .card {
-    background:white;
-    border:1px solid var(--border);
-    border-radius:15px;
-    padding:20px;
-    margin-bottom:15px;
-    display:flex;
-    align-items:center;
-    gap:18px;
-    cursor:pointer;
-    transition:.2s;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    transition: .2s;
 }
 
 .card:hover {
-    border-color:var(--primary);
-    background:#e0f2fe;
+    border-color: var(--primary);
+    background: #e0f2fe;
+    transform: translateY(-2px);
 }
 
-.cardIcon {
-    width:60px;
-    height:60px;
-    background:#f1f5f9;
-    border-radius:12px;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    font-size:32px;
+.card-icon {
+    font-size: 35px;
+    width: 60px;
+    height: 60px;
+    background: #f1f5f9;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card b {
+    display: block;
+    margin-bottom: 5px;
 }
 
 .card span {
-    display:block;
-    color:var(--muted);
-    font-size:13px;
-    margin-top:4px;
+    color: var(--muted);
+    font-size: 13px;
 }
 
+/* TELAS PACIENTE */
+
 .pagina {
-    display:none;
+    display: none;
 }
 
 .pagina.ativa {
-    display:block;
+    display: block;
 }
 
-/* =========================
-   CHAT
-========================= */
+.video {
+    height: 280px;
+    background: #111827;
+    color: white;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+button {
+    border: 0;
+    padding: 13px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn-principal {
+    background: var(--primary);
+    color: white;
+}
+
+.btn-danger {
+    background: var(--danger);
+    color: white;
+}
+
+.btn-cinza {
+    background: #e2e8f0;
+    color: var(--text);
+}
+
+/* CHAT */
 
 .chat {
-    height:450px;
-    overflow-y:auto;
-    background:#f8fafc;
-    border:1px solid var(--border);
-    border-radius:15px;
-    padding:15px;
-    display:flex;
-    flex-direction:column;
-    gap:10px;
-    margin:15px 0;
+    height: 430px;
+    overflow-y: auto;
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 12px;
 }
 
-.msg {
-    max-width:80%;
-    padding:12px 15px;
-    border-radius:12px;
-    font-size:14px;
-    line-height:1.4;
+.mensagem {
+    max-width: 80%;
+    padding: 12px 15px;
+    border-radius: 12px;
+    line-height: 1.4;
+    font-size: 14px;
 }
 
-.msg.eu {
-    background:var(--primary);
-    color:white;
-    align-self:flex-end;
+.mensagem.sistema {
+    background: white;
+    border: 1px solid var(--border);
+    align-self: flex-start;
 }
 
-.msg.outro {
-    background:white;
-    border:1px solid var(--border);
-    align-self:flex-start;
+.mensagem.eu {
+    background: var(--primary);
+    color: white;
+    align-self: flex-end;
 }
 
-.inputChat {
-    display:flex;
-    gap:8px;
+.chat-input {
+    display: flex;
+    gap: 8px;
 }
 
-.inputChat input {
-    flex:1;
-    padding:13px;
-    border:1px solid var(--border);
-    border-radius:10px;
+.chat-input input {
+    flex: 1;
+    border: 1px solid var(--border);
+    padding: 13px;
+    border-radius: 10px;
+    outline: none;
 }
 
-.inputChat button {
-    background:var(--primary);
-    color:white;
-    border:0;
-    padding:13px 18px;
-    border-radius:10px;
-    cursor:pointer;
-}
+/* ================================
+   PAINEL ATENDENTE
+================================ */
 
-/* =========================
-   ATENDENTE
-========================= */
-
-#atendente {
-    display:none;
-    min-height:100vh;
-    padding:20px;
+#sistema-atendente {
+    padding: 20px;
 }
 
 .painel {
-    max-width:1400px;
-    min-height:calc(100vh - 40px);
-    margin:auto;
-    background:white;
-    border:1px solid var(--border);
-    border-radius:20px;
-    overflow:hidden;
-    display:grid;
-    grid-template-columns:220px 1fr 220px;
+    max-width: 1400px;
+    min-height: calc(100vh - 40px);
+    margin: auto;
+    background: white;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    overflow: hidden;
+    display: grid;
+    grid-template-columns: 230px 1fr 230px;
 }
 
 .sidebar {
-    border-right:1px solid var(--border);
-    padding:20px;
+    border-right: 1px solid var(--border);
+    padding: 20px;
 }
 
-.areaChat {
-    padding:25px;
-    display:flex;
-    flex-direction:column;
+.sidebar h3 {
+    font-size: 12px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 20px;
 }
 
-.topo {
-    display:flex;
-    justify-content:space-between;
-    align-items:center;
-    padding-bottom:15px;
-    border-bottom:1px solid var(--border);
+.historico {
+    background: #f8fafc;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 8px;
+    font-size: 13px;
+}
+
+.area-atendimento {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.topo-atendimento {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 15px;
 }
 
 .macros {
-    display:flex;
-    gap:7px;
-    flex-wrap:wrap;
-    margin:15px 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin-bottom: 15px;
 }
 
 .macro {
-    background:#ecfdf5;
-    border:1px solid #a7f3d0;
-    color:#047857;
-    padding:8px 12px;
-    border-radius:8px;
-    cursor:pointer;
+    background: #ecfdf5;
+    color: #047857;
+    border: 1px solid #a7f3d0;
+    padding: 8px 10px;
+    font-size: 12px;
+}
+
+.area-atendimento .chat {
+    flex: 1;
+    height: auto;
+    min-height: 400px;
 }
 
 .telemetria {
-    border-left:1px solid var(--border);
-    padding:20px;
+    border-left: 1px solid var(--border);
+    padding: 20px;
 }
 
-.tele {
-    background:#f8fafc;
-    border:1px solid var(--border);
-    border-radius:12px;
-    padding:15px;
-    margin-bottom:12px;
+.tele-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 12px;
 }
 
-.tele small {
-    color:var(--muted);
-    display:block;
-    margin-bottom:5px;
+.tele-card small {
+    display: block;
+    color: var(--muted);
+    margin-bottom: 5px;
 }
 
-.btnSair {
-    width:100%;
-    padding:12px;
-    border:0;
-    border-radius:10px;
-    background:#fee2e2;
-    color:#b91c1c;
-    cursor:pointer;
-}
+/* RESPONSIVO */
 
-@media(max-width:800px) {
+@media(max-width: 850px) {
 
     .opcoes {
-        grid-template-columns:1fr;
+        grid-template-columns: 1fr;
     }
 
     .painel {
-        grid-template-columns:1fr;
+        grid-template-columns: 1fr;
     }
 
     .sidebar,
     .telemetria {
-        display:none;
+        display: none;
     }
 
-    #atendente {
-        padding:10px;
+    #sistema-atendente {
+        padding: 10px;
     }
-
 }
-
 </style>
 </head>
 
-
 <body>
 
-
-<!-- =====================================
+<!-- =========================================
      TELA INICIAL
-===================================== -->
+========================================= -->
 
-<section id="telaInicial">
+<section id="tela-inicial">
 
-<div class="containerInicial">
+    <div class="selecao">
 
-<div class="logo">🏥</div>
+        <div class="logo">🏥</div>
 
-<h1>Hospital Cuidar</h1>
+        <h1>Hospital Cuidar</h1>
 
-<p>
-Sistema de acessibilidade e atendimento
-</p>
+        <p>
+            Bem-vindo ao sistema de acessibilidade.
+            Selecione como deseja entrar.
+        </p>
 
-<div class="opcoes">
+        <div class="opcoes">
 
-<div class="opcao" onclick="abrirPaciente()">
+            <div class="opcao" onclick="entrarPaciente()">
+                <div class="icone">🧑‍🦽</div>
+                <h2>Sou Paciente</h2>
+                <span>
+                    Acessar atendimento, Libras,
+                    chat e solicitar ajuda.
+                </span>
+            </div>
 
-<div class="icone">🧑‍🦽</div>
+            <div class="opcao" onclick="abrirLogin()">
+                <div class="icone">🧑‍💼</div>
+                <h2>Sou Atendente</h2>
+                <span>
+                    Entrar no painel da recepção
+                    e atender pacientes.
+                </span>
+            </div>
 
-<h2>Sou Paciente</h2>
+        </div>
 
-<p>
-Acessar atendimento e conversar com a recepção.
-</p>
-
-</div>
-
-
-<div class="opcao" onclick="abrirLogin()">
-
-<div class="icone">🧑‍💼</div>
-
-<h2>Sou Atendente</h2>
-
-<p>
-Entrar no painel de atendimento.
-</p>
-
-</div>
-
-</div>
-
-</div>
+    </div>
 
 </section>
 
 
-<!-- =====================================
-     LOGIN
-===================================== -->
+<!-- =========================================
+     LOGIN ATENDENTE
+========================================= -->
 
-<section id="telaLogin">
+<section id="tela-login">
 
-<div class="login">
+    <div class="login">
 
-<div style="text-align:center;font-size:50px">
-🧑‍💼
-</div>
+        <div class="login-logo">🧑‍💼</div>
 
-<h2>Login do Atendente</h2>
+        <h2>Painel do Atendente</h2>
 
-<p>
-Acesso restrito à equipe.
-</p>
+        <p>Entre com suas credenciais.</p>
 
-<div id="erroLogin" class="erro">
-Usuário ou senha incorretos.
-</div>
+        <div id="erro-login" class="erro">
+            Usuário ou senha incorretos.
+        </div>
 
-<div class="campo">
+        <div class="campo">
+            <label>Usuário</label>
+            <input
+                type="text"
+                id="usuario"
+                placeholder="Digite seu usuário"
+                autocomplete="username"
+            >
+        </div>
 
-<label>Usuário</label>
+        <div class="campo">
+            <label>Senha</label>
+            <input
+                type="password"
+                id="senha"
+                placeholder="Digite sua senha"
+                autocomplete="current-password"
+                onkeydown="loginEnter(event)"
+            >
+        </div>
 
-<input
-id="usuario"
-type="text"
-placeholder="Usuário"
->
+        <button class="btn" onclick="fazerLogin()">
+            🔐 Entrar no Painel
+        </button>
 
-</div>
+        <button
+            class="btn btn-voltar"
+            onclick="voltarInicio()">
+            ← Voltar
+        </button>
 
-<div class="campo">
-
-<label>Senha</label>
-
-<input
-id="senha"
-type="password"
-placeholder="Senha"
-onkeydown="loginEnter(event)"
->
-
-</div>
-
-<button
-class="btn"
-onclick="loginAtendente()"
->
-🔐 Entrar
-</button>
-
-<button
-class="btn btn-voltar"
-onclick="voltarInicio()"
->
-← Voltar
-</button>
-
-</div>
+    </div>
 
 </section>
 
 
-<!-- =====================================
-     PACIENTE
-===================================== -->
+<!-- =========================================
+     SISTEMA DO PACIENTE
+========================================= -->
 
-<section id="paciente">
+<section id="sistema-paciente">
 
-<div class="header">
+    <header class="paciente-header">
 
-<strong>🏥 Hospital Cuidar</strong>
+        <strong>🏥 Hospital Cuidar</strong>
 
-<span class="status">
-● Conectado
-</span>
+        <span class="status">
+            ● Atendimento disponível
+        </span>
 
-</div>
+    </header>
 
+    <main class="paciente">
 
-<div class="paciente">
+        <!-- MENU -->
 
+        <div id="pagina-inicio" class="pagina ativa">
 
-<!-- MENU -->
+            <h2>Olá! Como podemos ajudar?</h2>
 
-<div id="menuPaciente" class="pagina ativa">
+            <p class="paciente-sub">
+                Escolha uma opção abaixo.
+            </p>
 
-<h2>Olá! Como podemos ajudar?</h2>
+            <div class="card" onclick="abrirPagina('pagina-libras')">
+                <div class="card-icon">🤟</div>
 
-<p style="color:#64748b;margin:8px 0 25px">
-Escolha uma opção.
-</p>
+                <div>
+                    <b>Vídeo Intérprete Libras</b>
+                    <span>
+                        Converse com um mediador por vídeo.
+                    </span>
+                </div>
+            </div>
 
+            <div class="card" onclick="abrirPagina('pagina-chat')">
+                <div class="card-icon">💬</div>
 
-<div class="card"
-onclick="mostrarPagina('chatPaciente')">
+                <div>
+                    <b>Conversar por Texto</b>
+                    <span>
+                        Fale por escrito com a recepção.
+                    </span>
+                </div>
+            </div>
 
-<div class="cardIcon">
-💬
-</div>
+            <div class="card" onclick="abrirPagina('pagina-ajuda')">
+                <div
+                    class="card-icon"
+                    style="background:#fee2e2">
+                    🚨
+                </div>
 
-<div>
+                <div>
+                    <b>Pedir Ajuda Presencial</b>
+                    <span>
+                        Solicite um enfermeiro.
+                    </span>
+                </div>
+            </div>
 
-<b>Conversar por Texto</b>
+            <button
+                class="btn-cinza"
+                style="margin-top:20px"
+                onclick="voltarInicio()">
+                Sair
+            </button>
 
-<span>
-Falar com a recepção.
-</span>
+        </div>
 
-</div>
 
-</div>
+        <!-- LIBRAS -->
 
+        <div id="pagina-libras" class="pagina">
 
-<div class="card"
-onclick="mostrarPagina('libras')">
+            <h2>🤟 Intérprete Libras</h2>
 
-<div class="cardIcon">
-🤟
-</div>
+            <p class="paciente-sub">
+                Inicie uma chamada com o mediador.
+            </p>
 
-<div>
+            <div class="video">
+                👤
+            </div>
 
-<b>Intérprete Libras</b>
+            <button
+                class="btn-principal"
+                onclick="alert('Conectando ao intérprete de Libras...')">
+                📹 Iniciar Vídeo
+            </button>
 
-<span>
-Iniciar atendimento em vídeo.
-</span>
+            <br><br>
 
-</div>
+            <button
+                class="btn-cinza"
+                onclick="abrirPagina('pagina-inicio')">
+                ← Voltar
+            </button>
 
-</div>
+        </div>
 
 
-<div class="card"
-onclick="pedirAjuda()">
+        <!-- CHAT -->
 
-<div
-class="cardIcon"
-style="background:#fee2e2"
->
-🚨
-</div>
+        <div id="pagina-chat" class="pagina">
 
-<div>
+            <h2>💬 Atendimento por Texto</h2>
 
-<b>Pedir Ajuda Presencial</b>
+            <p class="paciente-sub">
+                Digite sua mensagem para a recepção.
+            </p>
 
-<span>
-Chamar um profissional.
-</span>
+            <div class="chat" id="chat-paciente">
 
-</div>
+                <div class="mensagem sistema">
+                    <b>Hospital Cuidar</b><br>
+                    Olá! Como podemos ajudar?
+                    <br><br>
+                    Digite:
+                    <br>
+                    1 - Informações
+                    <br>
+                    2 - Localização
+                    <br>
+                    3 - Atendente humano
+                </div>
 
-</div>
+            </div>
 
-<br>
+            <div class="chat-input">
 
-<button
-class="btn"
-onclick="voltarInicio()"
->
-Sair
-</button>
+                <input
+                    id="mensagem-paciente"
+                    placeholder="Digite sua mensagem..."
+                    onkeydown="enterPaciente(event)"
+                >
 
-</div>
+                <button
+                    class="btn-principal"
+                    onclick="enviarPaciente()">
+                    Enviar
+                </button>
 
+            </div>
 
-<!-- LIBRAS -->
+            <br>
 
-<div id="libras" class="pagina">
+            <button
+                class="btn-cinza"
+                onclick="abrirPagina('pagina-inicio')">
+                ← Voltar
+            </button>
 
-<h2>🤟 Intérprete Libras</h2>
+        </div>
 
-<div style="
-height:300px;
-background:#111827;
-color:white;
-border-radius:15px;
-display:flex;
-align-items:center;
-justify-content:center;
-font-size:60px;
-margin:20px 0
-">
-👤
-</div>
 
-<button
-class="btn"
-onclick="alert('Conectando ao intérprete...')"
->
-📹 Iniciar Vídeo
-</button>
+        <!-- AJUDA -->
 
-<br><br>
+        <div id="pagina-ajuda" class="pagina">
 
-<button
-class="btn btn-voltar"
-onclick="mostrarPagina('menuPaciente')"
->
-← Voltar
-</button>
+            <h2>🚨 Ajuda Presencial</h2>
 
-</div>
+            <p class="paciente-sub">
+                Um profissional será chamado até você.
+            </p>
 
+            <div style="
+                background:#fee2e2;
+                color:#b91c1c;
+                padding:25px;
+                border-radius:15px;
+                text-align:center;
+                margin-bottom:20px;
+            ">
+                <strong>
+                    Deseja solicitar ajuda?
+                </strong>
+            </div>
 
-<!-- CHAT -->
+            <button
+                class="btn-danger"
+                onclick="solicitarAjuda()">
+                🚨 Sim, solicitar ajuda
+            </button>
 
-<div id="chatPaciente" class="pagina">
+            <br><br>
 
-<h2>💬 Chat</h2>
+            <button
+                class="btn-cinza"
+                onclick="abrirPagina('pagina-inicio')">
+                Cancelar
+            </button>
 
-<div
-id="mensagensPaciente"
-class="chat"
->
+        </div>
 
-<div class="msg outro">
-
-<b>Hospital Cuidar</b><br>
-
-Olá! Como podemos ajudar?
-
-</div>
-
-</div>
-
-
-<div class="inputChat">
-
-<input
-id="inputPaciente"
-placeholder="Digite sua mensagem..."
-onkeydown="enterPaciente(event)"
->
-
-<button
-onclick="enviarMensagemPaciente()"
->
-Enviar
-</button>
-
-</div>
-
-<br>
-
-<button
-class="btn btn-voltar"
-onclick="mostrarPagina('menuPaciente')"
->
-← Voltar
-</button>
-
-</div>
-
-</div>
+    </main>
 
 </section>
 
 
-<!-- =====================================
-     ATENDENTE
-===================================== -->
+<!-- =========================================
+     PAINEL ATENDENTE
+========================================= -->
 
-<section id="atendente">
+<section id="sistema-atendente">
 
-<div class="painel">
+    <div class="painel">
 
+        <!-- SIDEBAR -->
 
-<!-- SIDEBAR -->
+        <aside class="sidebar">
 
-<aside class="sidebar">
+            <h3>Histórico</h3>
 
-<h3>
-📋 Histórico
-</h3>
+            <div id="historico-atendimentos">
 
-<div id="historico">
+                <div
+                    style="
+                    color:#64748b;
+                    font-size:13px;
+                    text-align:center;
+                    padding:20px 0;
+                    "
+                    id="sem-historico">
+                    Nenhum atendimento finalizado.
+                </div>
 
-Nenhum atendimento.
+            </div>
 
-</div>
-
-</aside>
-
-
-<!-- CHAT -->
-
-<main class="areaChat">
-
-<div class="topo">
-
-<div>
-
-<strong>
-🟢 Paciente conectado
-</strong>
-
-<div style="font-size:12px;color:#64748b">
-Atendimento em tempo real
-</div>
-
-</div>
-
-<button
-onclick="encerrarAtendimento()"
-style="
-background:#fee2e2;
-color:#b91c1c;
-padding:10px;
-border:0;
-border-radius:8px;
-cursor:pointer
-"
->
-Concluir
-</button>
-
-</div>
+        </aside>
 
 
-<div class="macros">
+        <!-- ÁREA PRINCIPAL -->
 
-<button
-class="macro"
-onclick="macro('Olá! Como posso te ajudar hoje?')"
->
-👋 Boas-vindas
-</button>
+        <main class="area-atendimento">
 
-<button
-class="macro"
-onclick="macro('Por favor, aguarde um momento.')"
->
-⏳ Aguarde
-</button>
+            <div class="topo-atendimento">
 
-<button
-class="macro"
-onclick="macro('Por favor, siga até o Guichê 2.')"
->
-➡️ Guichê 2
-</button>
+                <div>
+                    <strong>
+                        🟢 Paciente conectado
+                    </strong>
 
-</div>
+                    <div
+                        style="
+                        color:#64748b;
+                        font-size:12px;
+                        margin-top:4px;
+                        ">
+                        Atendimento #9902
+                    </div>
+                </div>
 
+                <button
+                    class="btn-danger"
+                    onclick="encerrarAtendimento()">
+                    Concluir
+                </button>
 
-<div
-id="mensagensAtendente"
-class="chat"
->
-
-<div class="msg outro">
-
-<b>Sistema</b><br>
-
-Painel conectado ao Firebase.
-Aguardando mensagens.
-
-</div>
-
-</div>
+            </div>
 
 
-<div class="inputChat">
+            <!-- MACROS -->
 
-<input
-id="inputAtendente"
-placeholder="Responder ao paciente..."
-onkeydown="enterAtendente(event)"
->
+            <div class="macros">
 
-<button
-onclick="enviarMensagemAtendente()"
->
-Transmitir
-</button>
+                <button
+                    class="macro"
+                    onclick="enviarMacro('Olá! Como posso te ajudar hoje?')">
+                    👋 Boas-vindas
+                </button>
 
-</div>
+                <button
+                    class="macro"
+                    onclick="enviarMacro('Por favor, aguarde um momento enquanto verifico no sistema.')">
+                    ⏳ Aguarde
+                </button>
 
-</main>
+                <button
+                    class="macro"
+                    onclick="enviarMacro('Tudo pronto! Por favor, siga até o Guichê 2.')">
+                    ➡️ Guichê 2
+                </button>
 
-
-<!-- TELEMETRIA -->
-
-<aside class="telemetria">
-
-<div class="tele">
-
-<small>Conexão</small>
-
-<strong style="color:#10b981">
-🟢 Online
-</strong>
-
-</div>
+            </div>
 
 
-<div class="tele">
+            <!-- CHAT ATENDENTE -->
 
-<small>Paciente</small>
+            <div
+                class="chat"
+                id="chat-atendente">
 
-<strong>
-Conectado
-</strong>
+                <div class="mensagem sistema">
+                    <b>Sistema</b><br>
+                    Aguardando conexão com paciente...
+                </div>
 
-</div>
-
-
-<div class="tele">
-
-<small>Solicitação</small>
-
-<strong
-id="statusAjuda"
->
-Nenhuma
-</strong>
-
-</div>
+            </div>
 
 
-<button
-class="btnSair"
-onclick="sairAtendente()"
->
-🚪 Sair
-</button>
+            <div class="chat-input">
 
-</aside>
+                <input
+                    id="mensagem-atendente"
+                    placeholder="Digite uma resposta..."
+                    onkeydown="enterAtendente(event)"
+                >
 
-</div>
+                <button
+                    class="btn-principal"
+                    onclick="enviarAtendente()">
+                    Transmitir
+                </button>
+
+            </div>
+
+        </main>
+
+
+        <!-- TELEMETRIA -->
+
+        <aside class="telemetria">
+
+            <div class="tele-card">
+
+                <small>Estado da conexão</small>
+
+                <strong style="color:#10b981">
+                    🟢 Em conversa
+                </strong>
+
+            </div>
+
+            <div class="tele-card">
+
+                <small>Paciente</small>
+
+                <strong>
+                    #9902
+                </strong>
+
+            </div>
+
+            <div
+                class="tele-card"
+                id="alerta-card">
+
+                <small>Solicitação</small>
+
+                <strong id="status-solicitacao">
+                    Nenhuma
+                </strong>
+
+            </div>
+
+            <button
+                class="btn-cinza"
+                onclick="sairAtendente()"
+                style="width:100%">
+                🚪 Sair
+            </button>
+
+        </aside>
+
+    </div>
 
 </section>
 
-
-<!-- =====================================
-     FIREBASE
-===================================== -->
-
-<script type="module">
-
-import { initializeApp }
-from "https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js";
-
-import {
-    getFirestore,
-    collection,
-    addDoc,
-    query,
-    orderBy,
-    onSnapshot,
-    serverTimestamp
-}
-from "https://www.gstatic.com/firebasejs/12.0.0/firebase-firestore.js";
-
-
-/* CONFIGURAÇÃO FIREBASE */
-
-const firebaseConfig = {
-
-    apiKey:
-    "AIzaSyBS1bk1NNA1iybKHdq10C3Elrnx5TBkZ5",
-
-    authDomain:
-    "conecta-libras-b0650.firebaseapp.com",
-
-    projectId:
-    "conecta-libras-b0650",
-
-    storageBucket:
-    "conecta-libras-b0650.firebasestorage.app",
-
-    messagingSenderId:
-    "870360766039",
-
-    appId:
-    "1:870360766039:web:60e8e7d6261e3cdd6c3512",
-
-    measurementId:
-    "G-PBM61KR9NC"
-
-};
-
-
-/* INICIALIZA FIREBASE */
-
-const app =
-initializeApp(firebaseConfig);
-
-
-/* FIRESTORE */
-
-const db =
-getFirestore(app);
-
-
-/* =====================================
-   SALVAR MENSAGEM
-===================================== */
-
-window.salvarMensagem = async function(
-    texto,
-    remetente
-) {
-
-    try {
-
-        await addDoc(
-            collection(db, "mensagens"),
-            {
-
-                texto: texto,
-
-                remetente: remetente,
-
-                data: serverTimestamp()
-
-            }
-        );
-
-    } catch (erro) {
-
-        console.error(
-            "Erro ao salvar mensagem:",
-            erro
-        );
-
-    }
-
-};
-
-
-/* =====================================
-   RECEBER MENSAGENS EM TEMPO REAL
-===================================== */
-
-const mensagensQuery = query(
-
-    collection(db, "mensagens"),
-
-    orderBy("data", "asc")
-
-);
-
-
-onSnapshot(
-    mensagensQuery,
-    (snapshot) => {
-
-        const paciente =
-        document.getElementById(
-            "mensagensPaciente"
-        );
-
-        const atendente =
-        document.getElementById(
-            "mensagensAtendente"
-        );
-
-
-        paciente.innerHTML = "";
-
-        atendente.innerHTML = "";
-
-
-        snapshot.forEach(
-            (doc) => {
-
-                const mensagem =
-                doc.data();
-
-
-                const divPaciente =
-                document.createElement("div");
-
-                const divAtendente =
-                document.createElement("div");
-
-
-                if (
-                    mensagem.remetente ===
-                    "paciente"
-                ) {
-
-                    divPaciente.className =
-                    "msg eu";
-
-                    divAtendente.className =
-                    "msg outro";
-
-                    divPaciente.innerHTML =
-                    mensagem.texto;
-
-                    divAtendente.innerHTML =
-                    "<b>Paciente</b><br>" +
-                    mensagem.texto;
-
-                }
-
-                else {
-
-                    divPaciente.className =
-                    "msg outro";
-
-                    divAtendente.className =
-                    "msg eu";
-
-                    divPaciente.innerHTML =
-                    "<b>Atendente</b><br>" +
-                    mensagem.texto;
-
-                    divAtendente.innerHTML =
-                    mensagem.texto;
-
-                }
-
-
-                paciente.appendChild(
-                    divPaciente
-                );
-
-                atendente.appendChild(
-                    divAtendente
-                );
-
-            }
-        );
-
-
-        paciente.scrollTop =
-        paciente.scrollHeight;
-
-        atendente.scrollTop =
-        atendente.scrollHeight;
-
-    }
-);
-
-
-/* =====================================
-   PEDIDO DE AJUDA
-===================================== */
-
-window.pedirAjuda = async function() {
-
-    document.getElementById(
-        "statusAjuda"
-    ).textContent =
-    "🚨 ALERTA";
-
-    await salvarMensagem(
-        "🚨 PACIENTE SOLICITOU AJUDA PRESENCIAL!",
-        "paciente"
-    );
-
-    alert(
-        "🚨 Ajuda solicitada!\n\n" +
-        "A recepção foi avisada."
-    );
-
-};
-
-
-/* =====================================
-   ENVIO PACIENTE
-===================================== */
-
-window.enviarMensagemPaciente =
-async function() {
-
-    const campo =
-    document.getElementById(
-        "inputPaciente"
-    );
-
-    const texto =
-    campo.value.trim();
-
-    if (!texto) return;
-
-
-    await salvarMensagem(
-        texto,
-        "paciente"
-    );
-
-
-    campo.value = "";
-
-};
-
-
-/* =====================================
-   ENVIO ATENDENTE
-===================================== */
-
-window.enviarMensagemAtendente =
-async function() {
-
-    const campo =
-    document.getElementById(
-        "inputAtendente"
-    );
-
-    const texto =
-    campo.value.trim();
-
-    if (!texto) return;
-
-
-    await salvarMensagem(
-        texto,
-        "atendente"
-    );
-
-
-    campo.value = "";
-
-};
-
-
-/* MACROS */
-
-window.macro =
-function(texto) {
-
-    document.getElementById(
-        "inputAtendente"
-    ).value = texto;
-
-    enviarMensagemAtendente();
-
-};
-
-
-/* ENTER */
-
-window.enterPaciente =
-function(event) {
-
-    if (event.key === "Enter") {
-
-        enviarMensagemPaciente();
-
-    }
-
-};
-
-
-window.enterAtendente =
-function(event) {
-
-    if (event.key === "Enter") {
-
-        enviarMensagemAtendente();
-
-    }
-
-};
-
-</script>
-
-
-<!-- =====================================
-     JAVASCRIPT DA INTERFACE
-===================================== -->
 
 <script>
 
+/* =========================================
+   NAVEGAÇÃO INICIAL
+========================================= */
 
 function esconderTudo() {
 
-    document.getElementById(
-        "telaInicial"
-    ).style.display = "none";
-
-    document.getElementById(
-        "telaLogin"
-    ).style.display = "none";
-
-    document.getElementById(
-        "paciente"
-    ).style.display = "none";
-
-    document.getElementById(
-        "atendente"
-    ).style.display = "none";
+    document.getElementById("tela-inicial").style.display = "none";
+    document.getElementById("tela-login").style.display = "none";
+    document.getElementById("sistema-paciente").style.display = "none";
+    document.getElementById("sistema-atendente").style.display = "none";
 
 }
 
@@ -1275,52 +990,46 @@ function voltarInicio() {
 
     esconderTudo();
 
-    document.getElementById(
-        "telaInicial"
-    ).style.display = "flex";
+    document.getElementById("tela-inicial").style.display = "flex";
 
 }
 
 
-/* PACIENTE */
+/* =========================================
+   PACIENTE
+========================================= */
 
-function abrirPaciente() {
+function entrarPaciente() {
 
     esconderTudo();
 
-    document.getElementById(
-        "paciente"
-    ).style.display = "block";
+    document.getElementById("sistema-paciente").style.display = "block";
 
 }
 
 
-function mostrarPagina(id) {
+function abrirPagina(id) {
 
-    document
-    .querySelectorAll(".pagina")
-    .forEach(
-        pagina =>
-        pagina.classList.remove("ativa")
-    );
+    document.querySelectorAll(".pagina")
+        .forEach(p => p.classList.remove("ativa"));
 
-
-    document
-    .getElementById(id)
-    .classList.add("ativa");
+    document.getElementById(id)
+        .classList.add("ativa");
 
 }
 
 
-/* LOGIN */
+/* =========================================
+   LOGIN
+========================================= */
 
 function abrirLogin() {
 
     esconderTudo();
 
-    document.getElementById(
-        "telaLogin"
-    ).style.display = "flex";
+    document.getElementById("tela-login").style.display = "flex";
+
+    document.getElementById("usuario").focus();
 
 }
 
@@ -1328,120 +1037,332 @@ function abrirLogin() {
 function loginEnter(event) {
 
     if (event.key === "Enter") {
-
-        loginAtendente();
-
+        fazerLogin();
     }
 
 }
 
 
-function loginAtendente() {
+function fazerLogin() {
 
     const usuario =
-    document.getElementById(
-        "usuario"
-    ).value.trim();
+        document.getElementById("usuario").value.trim();
 
     const senha =
-    document.getElementById(
-        "senha"
-    ).value;
+        document.getElementById("senha").value;
+
+    const erro =
+        document.getElementById("erro-login");
 
 
     /*
-       LOGIN SOLICITADO
-
-       usuário: marcelo
-       senha: 123
+       LOGIN DO ATENDENTE
+       Usuário: marcelo
+       Senha: 123
     */
 
     if (
-        usuario.toLowerCase() ===
-        "marcelo"
-
-        &&
-
+        usuario.toLowerCase() === "marcelo" &&
         senha === "123"
     ) {
 
-        document.getElementById(
-            "erroLogin"
-        ).style.display = "none";
-
+        erro.style.display = "none";
 
         esconderTudo();
 
-
-        document.getElementById(
-            "atendente"
-        ).style.display = "block";
-
+        document.getElementById("sistema-atendente")
+            .style.display = "block";
 
     } else {
 
-        document.getElementById(
-            "erroLogin"
-        ).style.display = "block";
+        erro.style.display = "block";
+
+        document.getElementById("senha").value = "";
 
     }
 
 }
 
 
-/* SAIR */
+/* =========================================
+   CHAT PACIENTE
+========================================= */
+
+function adicionarMensagemPaciente(texto, tipo) {
+
+    const chat =
+        document.getElementById("chat-paciente");
+
+    const mensagem =
+        document.createElement("div");
+
+    mensagem.className =
+        "mensagem " + tipo;
+
+    mensagem.innerHTML = texto;
+
+    chat.appendChild(mensagem);
+
+    chat.scrollTop = chat.scrollHeight;
+
+}
+
+
+function enviarPaciente() {
+
+    const campo =
+        document.getElementById("mensagem-paciente");
+
+    const texto =
+        campo.value.trim();
+
+    if (!texto) return;
+
+
+    adicionarMensagemPaciente(
+        texto,
+        "eu"
+    );
+
+    campo.value = "";
+
+
+    /* Envia para o painel do atendente */
+
+    adicionarMensagemAtendente(
+        "<b>Paciente</b><br>" + texto,
+        "sistema"
+    );
+
+
+    /* Respostas automáticas */
+
+    if (texto === "1") {
+
+        setTimeout(() => {
+
+            adicionarMensagemPaciente(
+                "<b>Hospital</b><br>Os horários de visita são das 14h às 17h.",
+                "sistema"
+            );
+
+        }, 500);
+
+    }
+
+    else if (texto === "2") {
+
+        setTimeout(() => {
+
+            adicionarMensagemPaciente(
+                "<b>Hospital</b><br>Os consultórios ficam no 1º andar, Ala Norte.",
+                "sistema"
+            );
+
+        }, 500);
+
+    }
+
+    else if (texto === "3") {
+
+        setTimeout(() => {
+
+            adicionarMensagemPaciente(
+                "<b>Hospital</b><br>Conectando você com um atendente humano...",
+                "sistema"
+            );
+
+            adicionarMensagemAtendente(
+                "🚨 <b>Novo paciente solicitou atendimento por texto.</b>",
+                "sistema"
+            );
+
+        }, 500);
+
+    }
+
+}
+
+
+function enterPaciente(event) {
+
+    if (event.key === "Enter") {
+        enviarPaciente();
+    }
+
+}
+
+
+/* =========================================
+   CHAT ATENDENTE
+========================================= */
+
+function adicionarMensagemAtendente(texto, tipo) {
+
+    const chat =
+        document.getElementById("chat-atendente");
+
+    const mensagem =
+        document.createElement("div");
+
+    mensagem.className =
+        "mensagem " + tipo;
+
+    mensagem.innerHTML = texto;
+
+    chat.appendChild(mensagem);
+
+    chat.scrollTop = chat.scrollHeight;
+
+}
+
+
+function enviarAtendente() {
+
+    const campo =
+        document.getElementById("mensagem-atendente");
+
+    const texto =
+        campo.value.trim();
+
+    if (!texto) return;
+
+
+    adicionarMensagemAtendente(
+        "<b>Atendente</b><br>" + texto,
+        "eu"
+    );
+
+    campo.value = "";
+
+
+    /* Mostra também no paciente */
+
+    adicionarMensagemPaciente(
+        "<b>Atendente</b><br>" + texto,
+        "sistema"
+    );
+
+}
+
+
+function enterAtendente(event) {
+
+    if (event.key === "Enter") {
+        enviarAtendente();
+    }
+
+}
+
+
+function enviarMacro(texto) {
+
+    document.getElementById("mensagem-atendente")
+        .value = texto;
+
+    enviarAtendente();
+
+}
+
+
+/* =========================================
+   AJUDA PRESENCIAL
+========================================= */
+
+function solicitarAjuda() {
+
+    alert(
+        "🚨 Solicitação enviada!\n\n" +
+        "Um profissional foi acionado."
+    );
+
+
+    document.getElementById("status-solicitacao")
+        .textContent = "🚨 AJUDA SOLICITADA";
+
+    document.getElementById("status-solicitacao")
+        .style.color = "#ef4444";
+
+
+    /* Também informa o painel */
+
+    adicionarMensagemAtendente(
+        "🚨 <b>ALERTA DE APOIO</b><br>O paciente solicitou ajuda presencial.",
+        "sistema"
+    );
+
+
+    abrirPagina("pagina-inicio");
+
+}
+
+
+/* =========================================
+   ENCERRAR ATENDIMENTO
+========================================= */
+
+let numeroFicha = 101;
+
+
+function encerrarAtendimento() {
+
+    const historico =
+        document.getElementById("historico-atendimentos");
+
+    const vazio =
+        document.getElementById("sem-historico");
+
+    if (vazio) {
+        vazio.remove();
+    }
+
+
+    const item =
+        document.createElement("div");
+
+    item.className = "historico";
+
+    item.innerHTML = `
+        <strong>Ficha #${numeroFicha}</strong>
+        <br>
+        <span style="color:#10b981;font-size:11px">
+            ● Concluído
+        </span>
+    `;
+
+    historico.prepend(item);
+
+    numeroFicha++;
+
+
+    adicionarMensagemAtendente(
+        "✅ Atendimento finalizado.",
+        "sistema"
+    );
+
+
+    alert("Atendimento concluído com sucesso.");
+
+}
+
 
 function sairAtendente() {
 
-    document.getElementById(
-        "usuario"
-    ).value = "";
-
-    document.getElementById(
-        "senha"
-    ).value = "";
+    document.getElementById("usuario").value = "";
+    document.getElementById("senha").value = "";
 
     voltarInicio();
 
 }
 
 
-/* ENCERRAR */
+/* =========================================
+   INICIALIZAÇÃO
+========================================= */
 
-function encerrarAtendimento() {
+esconderTudo();
 
-    const historico =
-    document.getElementById(
-        "historico"
-    );
-
-
-    const item =
-    document.createElement("div");
-
-    item.style.padding =
-    "10px";
-
-    item.style.background =
-    "#f8fafc";
-
-    item.style.borderRadius =
-    "8px";
-
-    item.style.marginBottom =
-    "8px";
-
-
-    item.innerHTML =
-    "📋 Atendimento concluído<br>" +
-    "<small style='color:#10b981'>" +
-    "● Finalizado" +
-    "</small>";
-
-
-    historico.prepend(item);
-
-}
+document.getElementById("tela-inicial").style.display = "flex";
 
 </script>
 
