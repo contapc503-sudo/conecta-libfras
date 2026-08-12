@@ -1,0 +1,1449 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hospital Cuidar - Conecta Libras</title>
+
+<style>
+
+:root {
+    --primary:#0ea5e9;
+    --primary-dark:#0284c7;
+    --success:#10b981;
+    --danger:#ef4444;
+    --bg:#f1f5f9;
+    --white:#fff;
+    --text:#1e293b;
+    --muted:#64748b;
+    --border:#e2e8f0;
+}
+
+* {
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:Arial,sans-serif;
+}
+
+body {
+    background:var(--bg);
+    color:var(--text);
+    min-height:100vh;
+}
+
+/* =========================
+   TELA INICIAL
+========================= */
+
+#telaInicial {
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.containerInicial {
+    width:100%;
+    max-width:800px;
+    text-align:center;
+}
+
+.logo {
+    font-size:60px;
+}
+
+.containerInicial h1 {
+    font-size:32px;
+    margin:10px 0;
+}
+
+.containerInicial p {
+    color:var(--muted);
+    margin-bottom:30px;
+}
+
+.opcoes {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.opcao {
+    background:white;
+    border:2px solid var(--border);
+    border-radius:20px;
+    padding:40px 20px;
+    cursor:pointer;
+    transition:.2s;
+    box-shadow:0 10px 30px rgba(0,0,0,.05);
+}
+
+.opcao:hover {
+    border-color:var(--primary);
+    transform:translateY(-4px);
+}
+
+.opcao .icone {
+    font-size:55px;
+    margin-bottom:15px;
+}
+
+.opcao p {
+    margin-top:8px;
+    font-size:14px;
+}
+
+/* =========================
+   LOGIN
+========================= */
+
+#telaLogin {
+    display:none;
+    min-height:100vh;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.login {
+    width:100%;
+    max-width:400px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+}
+
+.login h2 {
+    text-align:center;
+    margin-bottom:8px;
+}
+
+.login > p {
+    text-align:center;
+    color:var(--muted);
+    margin-bottom:25px;
+}
+
+.campo {
+    margin-bottom:15px;
+}
+
+.campo label {
+    display:block;
+    font-size:13px;
+    font-weight:bold;
+    margin-bottom:6px;
+}
+
+.campo input {
+    width:100%;
+    padding:14px;
+    border:1px solid var(--border);
+    border-radius:10px;
+    outline:none;
+}
+
+.btn {
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:var(--primary);
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:8px;
+}
+
+.btn:hover {
+    background:var(--primary-dark);
+}
+
+.btn-voltar {
+    background:#e2e8f0;
+    color:var(--text);
+}
+
+.erro {
+    display:none;
+    background:#fee2e2;
+    color:#b91c1c;
+    padding:12px;
+    border-radius:10px;
+    margin-bottom:15px;
+    text-align:center;
+    font-size:13px;
+}
+
+/* =========================
+   PACIENTE
+========================= */
+
+#paciente {
+    display:none;
+}
+
+.header {
+    background:white;
+    border-bottom:1px solid var(--border);
+    padding:18px 25px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.status {
+    color:var(--success);
+    font-size:13px;
+    font-weight:bold;
+}
+
+.paciente {
+    max-width:700px;
+    margin:35px auto;
+    padding:20px;
+}
+
+.card {
+    background:white;
+    border:1px solid var(--border);
+    border-radius:15px;
+    padding:20px;
+    margin-bottom:15px;
+    display:flex;
+    align-items:center;
+    gap:18px;
+    cursor:pointer;
+    transition:.2s;
+}
+
+.card:hover {
+    border-color:var(--primary);
+    background:#e0f2fe;
+}
+
+.cardIcon {
+    width:60px;
+    height:60px;
+    background:#f1f5f9;
+    border-radius:12px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:32px;
+}
+
+.card span {
+    display:block;
+    color:var(--muted);
+    font-size:13px;
+    margin-top:4px;
+}
+
+.pagina {
+    display:none;
+}
+
+.pagina.ativa {
+    display:block;
+}
+
+/* =========================
+   CHAT
+========================= */
+
+.chat {
+    height:450px;
+    overflow-y:auto;
+    background:#f8fafc;
+    border:1px solid var(--border);
+    border-radius:15px;
+    padding:15px;
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+    margin:15px 0;
+}
+
+.msg {
+    max-width:80%;
+    padding:12px 15px;
+    border-radius:12px;
+    font-size:14px;
+    line-height:1.4;
+}
+
+.msg.eu {
+    background:var(--primary);
+    color:white;
+    align-self:flex-end;
+}
+
+.msg.outro {
+    background:white;
+    border:1px solid var(--border);
+    align-self:flex-start;
+}
+
+.inputChat {
+    display:flex;
+    gap:8px;
+}
+
+.inputChat input {
+    flex:1;
+    padding:13px;
+    border:1px solid var(--border);
+    border-radius:10px;
+}
+
+.inputChat button {
+    background:var(--primary);
+    color:white;
+    border:0;
+    padding:13px 18px;
+    border-radius:10px;
+    cursor:pointer;
+}
+
+/* =========================
+   ATENDENTE
+========================= */
+
+#atendente {
+    display:none;
+    min-height:100vh;
+    padding:20px;
+}
+
+.painel {
+    max-width:1400px;
+    min-height:calc(100vh - 40px);
+    margin:auto;
+    background:white;
+    border:1px solid var(--border);
+    border-radius:20px;
+    overflow:hidden;
+    display:grid;
+    grid-template-columns:220px 1fr 220px;
+}
+
+.sidebar {
+    border-right:1px solid var(--border);
+    padding:20px;
+}
+
+.areaChat {
+    padding:25px;
+    display:flex;
+    flex-direction:column;
+}
+
+.topo {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding-bottom:15px;
+    border-bottom:1px solid var(--border);
+}
+
+.macros {
+    display:flex;
+    gap:7px;
+    flex-wrap:wrap;
+    margin:15px 0;
+}
+
+.macro {
+    background:#ecfdf5;
+    border:1px solid #a7f3d0;
+    color:#047857;
+    padding:8px 12px;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.telemetria {
+    border-left:1px solid var(--border);
+    padding:20px;
+}
+
+.tele {
+    background:#f8fafc;
+    border:1px solid var(--border);
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:12px;
+}
+
+.tele small {
+    color:var(--muted);
+    display:block;
+    margin-bottom:5px;
+}
+
+.btnSair {
+    width:100%;
+    padding:12px;
+    border:0;
+    border-radius:10px;
+    background:#fee2e2;
+    color:#b91c1c;
+    cursor:pointer;
+}
+
+@media(max-width:800px) {
+
+    .opcoes {
+        grid-template-columns:1fr;
+    }
+
+    .painel {
+        grid-template-columns:1fr;
+    }
+
+    .sidebar,
+    .telemetria {
+        display:none;
+    }
+
+    #atendente {
+        padding:10px;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     TELA INICIAL
+===================================== -->
+
+<section id="telaInicial">
+
+<div class="containerInicial">
+
+<div class="logo">🏥</div>
+
+<h1>Hospital Cuidar</h1>
+
+<p>
+Sistema de acessibilidade e atendimento
+</p>
+
+<div class="opcoes">
+
+<div class="opcao" onclick="abrirPaciente()">
+
+<div class="icone">🧑‍🦽</div>
+
+<h2>Sou Paciente</h2>
+
+<p>
+Acessar atendimento e conversar com a recepção.
+</p>
+
+</div>
+
+
+<div class="opcao" onclick="abrirLogin()">
+
+<div class="icone">🧑‍💼</div>
+
+<h2>Sou Atendente</h2>
+
+<p>
+Entrar no painel de atendimento.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================
+     LOGIN
+===================================== -->
+
+<section id="telaLogin">
+
+<div class="login">
+
+<div style="text-align:center;font-size:50px">
+🧑‍💼
+</div>
+
+<h2>Login do Atendente</h2>
+
+<p>
+Acesso restrito à equipe.
+</p>
+
+<div id="erroLogin" class="erro">
+Usuário ou senha incorretos.
+</div>
+
+<div class="campo">
+
+<label>Usuário</label>
+
+<input
+id="usuario"
+type="text"
+placeholder="Usuário"
+>
+
+</div>
+
+<div class="campo">
+
+<label>Senha</label>
+
+<input
+id="senha"
+type="password"
+placeholder="Senha"
+onkeydown="loginEnter(event)"
+>
+
+</div>
+
+<button
+class="btn"
+onclick="loginAtendente()"
+>
+🔐 Entrar
+</button>
+
+<button
+class="btn btn-voltar"
+onclick="voltarInicio()"
+>
+← Voltar
+</button>
+
+</div>
+
+</section>
+
+
+<!-- =====================================
+     PACIENTE
+===================================== -->
+
+<section id="paciente">
+
+<div class="header">
+
+<strong>🏥 Hospital Cuidar</strong>
+
+<span class="status">
+● Conectado
+</span>
+
+</div>
+
+
+<div class="paciente">
+
+
+<!-- MENU -->
+
+<div id="menuPaciente" class="pagina ativa">
+
+<h2>Olá! Como podemos ajudar?</h2>
+
+<p style="color:#64748b;margin:8px 0 25px">
+Escolha uma opção.
+</p>
+
+
+<div class="card"
+onclick="mostrarPagina('chatPaciente')">
+
+<div class="cardIcon">
+💬
+</div>
+
+<div>
+
+<b>Conversar por Texto</b>
+
+<span>
+Falar com a recepção.
+</span>
+
+</div>
+
+</div>
+
+
+<div class="card"
+onclick="mostrarPagina('libras')">
+
+<div class="cardIcon">
+🤟
+</div>
+
+<div>
+
+<b>Intérprete Libras</b>
+
+<span>
+Iniciar atendimento em vídeo.
+</span>
+
+</div>
+
+</div>
+
+
+<div class="card"
+onclick="pedirAjuda()">
+
+<div
+class="cardIcon"
+style="background:#fee2e2"
+>
+🚨
+</div>
+
+<div>
+
+<b>Pedir Ajuda Presencial</b>
+
+<span>
+Chamar um profissional.
+</span>
+
+</div>
+
+</div>
+
+<br>
+
+<button
+class="btn"
+onclick="voltarInicio()"
+>
+Sair
+</button>
+
+</div>
+
+
+<!-- LIBRAS -->
+
+<div id="libras" class="pagina">
+
+<h2>🤟 Intérprete Libras</h2>
+
+<div style="
+height:300px;
+background:#111827;
+color:white;
+border-radius:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:60px;
+margin:20px 0
+">
+👤
+</div>
+
+<button
+class="btn"
+onclick="alert('Conectando ao intérprete...')"
+>
+📹 Iniciar Vídeo
+</button>
+
+<br><br>
+
+<button
+class="btn btn-voltar"
+onclick="mostrarPagina('menuPaciente')"
+>
+← Voltar
+</button>
+
+</div>
+
+
+<!-- CHAT -->
+
+<div id="chatPaciente" class="pagina">
+
+<h2>💬 Chat</h2>
+
+<div
+id="mensagensPaciente"
+class="chat"
+>
+
+<div class="msg outro">
+
+<b>Hospital Cuidar</b><br>
+
+Olá! Como podemos ajudar?
+
+</div>
+
+</div>
+
+
+<div class="inputChat">
+
+<input
+id="inputPaciente"
+placeholder="Digite sua mensagem..."
+onkeydown="enterPaciente(event)"
+>
+
+<button
+onclick="enviarMensagemPaciente()"
+>
+Enviar
+</button>
+
+</div>
+
+<br>
+
+<button
+class="btn btn-voltar"
+onclick="mostrarPagina('menuPaciente')"
+>
+← Voltar
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =====================================
+     ATENDENTE
+===================================== -->
+
+<section id="atendente">
+
+<div class="painel">
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<h3>
+📋 Histórico
+</h3>
+
+<div id="historico">
+
+Nenhum atendimento.
+
+</div>
+
+</aside>
+
+
+<!-- CHAT -->
+
+<main class="areaChat">
+
+<div class="topo">
+
+<div>
+
+<strong>
+🟢 Paciente conectado
+</strong>
+
+<div style="font-size:12px;color:#64748b">
+Atendimento em tempo real
+</div>
+
+</div>
+
+<button
+onclick="encerrarAtendimento()"
+style="
+background:#fee2e2;
+color:#b91c1c;
+padding:10px;
+border:0;
+border-radius:8px;
+cursor:pointer
+"
+>
+Concluir
+</button>
+
+</div>
+
+
+<div class="macros">
+
+<button
+class="macro"
+onclick="macro('Olá! Como posso te ajudar hoje?')"
+>
+👋 Boas-vindas
+</button>
+
+<button
+class="macro"
+onclick="macro('Por favor, aguarde um momento.')"
+>
+⏳ Aguarde
+</button>
+
+<button
+class="macro"
+onclick="macro('Por favor, siga até o Guichê 2.')"
+>
+➡️ Guichê 2
+</button>
+
+</div>
+
+
+<div
+id="mensagensAtendente"
+class="chat"
+>
+
+<div class="msg outro">
+
+<b>Sistema</b><br>
+
+Painel conectado ao Firebase.
+Aguardando mensagens.
+
+</div>
+
+</div>
+
+
+<div class="inputChat">
+
+<input
+id="inputAtendente"
+placeholder="Responder ao paciente..."
+onkeydown="enterAtendente(event)"
+>
+
+<button
+onclick="enviarMensagemAtendente()"
+>
+Transmitir
+</button>
+
+</div>
+
+</main>
+
+
+<!-- TELEMETRIA -->
+
+<aside class="telemetria">
+
+<div class="tele">
+
+<small>Conexão</small>
+
+<strong style="color:#10b981">
+🟢 Online
+</strong>
+
+</div>
+
+
+<div class="tele">
+
+<small>Paciente</small>
+
+<strong>
+Conectado
+</strong>
+
+</div>
+
+
+<div class="tele">
+
+<small>Solicitação</small>
+
+<strong
+id="statusAjuda"
+>
+Nenhuma
+</strong>
+
+</div>
+
+
+<button
+class="btnSair"
+onclick="sairAtendente()"
+>
+🚪 Sair
+</button>
+
+</aside>
+
+</div>
+
+</section>
+
+
+<!-- =====================================
+     FIREBASE
+===================================== -->
+
+<script type="module">
+
+import { initializeApp }
+from "https://www.gstatic.com/firebasejs/12.0.0/firebase-app.js";
+
+import {
+    getFirestore,
+    collection,
+    addDoc,
+    query,
+    orderBy,
+    onSnapshot,
+    serverTimestamp
+}
+from "https://www.gstatic.com/firebasejs/12.0.0/firebase-firestore.js";
+
+
+/* CONFIGURAÇÃO FIREBASE */
+
+const firebaseConfig = {
+
+    apiKey:
+    "AIzaSyBS1bk1NNA1iybKHdq10C3Elrnx5TBkZ5",
+
+    authDomain:
+    "conecta-libras-b0650.firebaseapp.com",
+
+    projectId:
+    "conecta-libras-b0650",
+
+    storageBucket:
+    "conecta-libras-b0650.firebasestorage.app",
+
+    messagingSenderId:
+    "870360766039",
+
+    appId:
+    "1:870360766039:web:60e8e7d6261e3cdd6c3512",
+
+    measurementId:
+    "G-PBM61KR9NC"
+
+};
+
+
+/* INICIALIZA FIREBASE */
+
+const app =
+initializeApp(firebaseConfig);
+
+
+/* FIRESTORE */
+
+const db =
+getFirestore(app);
+
+
+/* =====================================
+   SALVAR MENSAGEM
+===================================== */
+
+window.salvarMensagem = async function(
+    texto,
+    remetente
+) {
+
+    try {
+
+        await addDoc(
+            collection(db, "mensagens"),
+            {
+
+                texto: texto,
+
+                remetente: remetente,
+
+                data: serverTimestamp()
+
+            }
+        );
+
+    } catch (erro) {
+
+        console.error(
+            "Erro ao salvar mensagem:",
+            erro
+        );
+
+    }
+
+};
+
+
+/* =====================================
+   RECEBER MENSAGENS EM TEMPO REAL
+===================================== */
+
+const mensagensQuery = query(
+
+    collection(db, "mensagens"),
+
+    orderBy("data", "asc")
+
+);
+
+
+onSnapshot(
+    mensagensQuery,
+    (snapshot) => {
+
+        const paciente =
+        document.getElementById(
+            "mensagensPaciente"
+        );
+
+        const atendente =
+        document.getElementById(
+            "mensagensAtendente"
+        );
+
+
+        paciente.innerHTML = "";
+
+        atendente.innerHTML = "";
+
+
+        snapshot.forEach(
+            (doc) => {
+
+                const mensagem =
+                doc.data();
+
+
+                const divPaciente =
+                document.createElement("div");
+
+                const divAtendente =
+                document.createElement("div");
+
+
+                if (
+                    mensagem.remetente ===
+                    "paciente"
+                ) {
+
+                    divPaciente.className =
+                    "msg eu";
+
+                    divAtendente.className =
+                    "msg outro";
+
+                    divPaciente.innerHTML =
+                    mensagem.texto;
+
+                    divAtendente.innerHTML =
+                    "<b>Paciente</b><br>" +
+                    mensagem.texto;
+
+                }
+
+                else {
+
+                    divPaciente.className =
+                    "msg outro";
+
+                    divAtendente.className =
+                    "msg eu";
+
+                    divPaciente.innerHTML =
+                    "<b>Atendente</b><br>" +
+                    mensagem.texto;
+
+                    divAtendente.innerHTML =
+                    mensagem.texto;
+
+                }
+
+
+                paciente.appendChild(
+                    divPaciente
+                );
+
+                atendente.appendChild(
+                    divAtendente
+                );
+
+            }
+        );
+
+
+        paciente.scrollTop =
+        paciente.scrollHeight;
+
+        atendente.scrollTop =
+        atendente.scrollHeight;
+
+    }
+);
+
+
+/* =====================================
+   PEDIDO DE AJUDA
+===================================== */
+
+window.pedirAjuda = async function() {
+
+    document.getElementById(
+        "statusAjuda"
+    ).textContent =
+    "🚨 ALERTA";
+
+    await salvarMensagem(
+        "🚨 PACIENTE SOLICITOU AJUDA PRESENCIAL!",
+        "paciente"
+    );
+
+    alert(
+        "🚨 Ajuda solicitada!\n\n" +
+        "A recepção foi avisada."
+    );
+
+};
+
+
+/* =====================================
+   ENVIO PACIENTE
+===================================== */
+
+window.enviarMensagemPaciente =
+async function() {
+
+    const campo =
+    document.getElementById(
+        "inputPaciente"
+    );
+
+    const texto =
+    campo.value.trim();
+
+    if (!texto) return;
+
+
+    await salvarMensagem(
+        texto,
+        "paciente"
+    );
+
+
+    campo.value = "";
+
+};
+
+
+/* =====================================
+   ENVIO ATENDENTE
+===================================== */
+
+window.enviarMensagemAtendente =
+async function() {
+
+    const campo =
+    document.getElementById(
+        "inputAtendente"
+    );
+
+    const texto =
+    campo.value.trim();
+
+    if (!texto) return;
+
+
+    await salvarMensagem(
+        texto,
+        "atendente"
+    );
+
+
+    campo.value = "";
+
+};
+
+
+/* MACROS */
+
+window.macro =
+function(texto) {
+
+    document.getElementById(
+        "inputAtendente"
+    ).value = texto;
+
+    enviarMensagemAtendente();
+
+};
+
+
+/* ENTER */
+
+window.enterPaciente =
+function(event) {
+
+    if (event.key === "Enter") {
+
+        enviarMensagemPaciente();
+
+    }
+
+};
+
+
+window.enterAtendente =
+function(event) {
+
+    if (event.key === "Enter") {
+
+        enviarMensagemAtendente();
+
+    }
+
+};
+
+</script>
+
+
+<!-- =====================================
+     JAVASCRIPT DA INTERFACE
+===================================== -->
+
+<script>
+
+
+function esconderTudo() {
+
+    document.getElementById(
+        "telaInicial"
+    ).style.display = "none";
+
+    document.getElementById(
+        "telaLogin"
+    ).style.display = "none";
+
+    document.getElementById(
+        "paciente"
+    ).style.display = "none";
+
+    document.getElementById(
+        "atendente"
+    ).style.display = "none";
+
+}
+
+
+function voltarInicio() {
+
+    esconderTudo();
+
+    document.getElementById(
+        "telaInicial"
+    ).style.display = "flex";
+
+}
+
+
+/* PACIENTE */
+
+function abrirPaciente() {
+
+    esconderTudo();
+
+    document.getElementById(
+        "paciente"
+    ).style.display = "block";
+
+}
+
+
+function mostrarPagina(id) {
+
+    document
+    .querySelectorAll(".pagina")
+    .forEach(
+        pagina =>
+        pagina.classList.remove("ativa")
+    );
+
+
+    document
+    .getElementById(id)
+    .classList.add("ativa");
+
+}
+
+
+/* LOGIN */
+
+function abrirLogin() {
+
+    esconderTudo();
+
+    document.getElementById(
+        "telaLogin"
+    ).style.display = "flex";
+
+}
+
+
+function loginEnter(event) {
+
+    if (event.key === "Enter") {
+
+        loginAtendente();
+
+    }
+
+}
+
+
+function loginAtendente() {
+
+    const usuario =
+    document.getElementById(
+        "usuario"
+    ).value.trim();
+
+    const senha =
+    document.getElementById(
+        "senha"
+    ).value;
+
+
+    /*
+       LOGIN SOLICITADO
+
+       usuário: marcelo
+       senha: 123
+    */
+
+    if (
+        usuario.toLowerCase() ===
+        "marcelo"
+
+        &&
+
+        senha === "123"
+    ) {
+
+        document.getElementById(
+            "erroLogin"
+        ).style.display = "none";
+
+
+        esconderTudo();
+
+
+        document.getElementById(
+            "atendente"
+        ).style.display = "block";
+
+
+    } else {
+
+        document.getElementById(
+            "erroLogin"
+        ).style.display = "block";
+
+    }
+
+}
+
+
+/* SAIR */
+
+function sairAtendente() {
+
+    document.getElementById(
+        "usuario"
+    ).value = "";
+
+    document.getElementById(
+        "senha"
+    ).value = "";
+
+    voltarInicio();
+
+}
+
+
+/* ENCERRAR */
+
+function encerrarAtendimento() {
+
+    const historico =
+    document.getElementById(
+        "historico"
+    );
+
+
+    const item =
+    document.createElement("div");
+
+    item.style.padding =
+    "10px";
+
+    item.style.background =
+    "#f8fafc";
+
+    item.style.borderRadius =
+    "8px";
+
+    item.style.marginBottom =
+    "8px";
+
+
+    item.innerHTML =
+    "📋 Atendimento concluído<br>" +
+    "<small style='color:#10b981'>" +
+    "● Finalizado" +
+    "</small>";
+
+
+    historico.prepend(item);
+
+}
+
+</script>
+
+</body>
+</html>
