@@ -140,7 +140,7 @@ button{cursor:pointer}
 }
 
 /* =========================
-   ÃREA DO PACIENTE
+   ÁREA DO PACIENTE
 ========================= */
 
 #sistema-paciente,#sistema-atendente{
@@ -331,7 +331,7 @@ button{cursor:pointer}
 }
 
 /* =========================
-   PÃGINAS
+   PÁGINAS
 ========================= */
 
 .pagina{display:none}
@@ -667,19 +667,19 @@ button{cursor:pointer}
 ========================= -->
 <section id="tela-inicial">
   <div class="selecao">
-    <div class="logo">ð¥</div>
+    <div class="logo">🏥</div>
     <h1>Hospital Cuidar</h1>
-    <p>Conecta Libras â sistema de acessibilidade e atendimento.</p>
+    <p>Conecta Libras — sistema de acessibilidade e atendimento.</p>
 
     <div class="opcoes">
       <div class="opcao" onclick="entrarPaciente()">
-        <div class="icone">ð§âð¦½</div>
+        <div class="icone">🧑‍🦽</div>
         <h2>Sou Paciente</h2>
-        <span>ComunicaÃ§Ã£o acessÃ­vel, atendimento e solicitaÃ§Ãµes.</span>
+        <span>Comunicação acessível, atendimento e solicitações.</span>
       </div>
 
       <div class="opcao" onclick="abrirLogin()">
-        <div class="icone">ð§âð¼</div>
+        <div class="icone">🧑‍💼</div>
         <h2>Sou Profissional</h2>
         <span>Acesse o painel para atender pacientes.</span>
       </div>
@@ -692,17 +692,17 @@ button{cursor:pointer}
 ========================= -->
 <section id="tela-login">
   <div class="login">
-    <div class="login-logo">ð§âð¼</div>
+    <div class="login-logo">🧑‍💼</div>
     <h2>Painel do Profissional</h2>
     <p>Entre com suas credenciais.</p>
 
     <div id="erro-login" class="erro">
-      UsuÃ¡rio ou senha incorretos.
+      Usuário ou senha incorretos.
     </div>
 
     <div class="campo">
-      <label>UsuÃ¡rio</label>
-      <input type="text" id="usuario" placeholder="Digite seu usuÃ¡rio" autocomplete="username">
+      <label>Usuário</label>
+      <input type="text" id="usuario" placeholder="Digite seu usuário" autocomplete="username">
     </div>
 
     <div class="campo">
@@ -710,8 +710,8 @@ button{cursor:pointer}
       <input type="password" id="senha" placeholder="Digite sua senha" autocomplete="current-password" onkeydown="loginEnter(event)">
     </div>
 
-    <button class="btn" onclick="fazerLogin()">ð Entrar no Painel</button>
-    <button class="btn btn-voltar" onclick="voltarInicio()">â Voltar</button>
+    <button class="btn" onclick="fazerLogin()">🔐 Entrar no Painel</button>
+    <button class="btn btn-voltar" onclick="voltarInicio()">← Voltar</button>
   </div>
 </section>
 
@@ -721,13 +721,13 @@ button{cursor:pointer}
 <section id="sistema-paciente">
 
   <header class="paciente-header">
-    <strong>ð¥ Hospital Cuidar</strong>
-    <span class="status">â Sistema online</span>
+    <strong>🏥 Hospital Cuidar</strong>
+    <span class="status">● Sistema online</span>
   </header>
 
   <main class="paciente">
 
-    <!-- NOVO MENU ACESSÃVEL -->
+    <!-- NOVO MENU ACESSÍVEL -->
     <div id="pagina-inicio" class="pagina ativa">
 
       <div class="hero-paciente">
@@ -735,46 +735,46 @@ button{cursor:pointer}
         <p>Como podemos te ajudar hoje?</p>
       </div>
 
-      <div class="menu-label">ð¤ Atendimento acessÃ­vel</div>
+      <div class="menu-label">🤟 Atendimento acessível</div>
 
       <div class="menu-card" onclick="abrirPagina('pagina-libras')">
-        <div class="menu-icon">ð¤</div>
+        <div class="menu-icon">🤟</div>
         <div class="menu-card-content">
           <strong>Atendimento com especialista em Libras</strong>
           <span>Converse com um atendente por videochamada em Libras.</span>
         </div>
-        <div class="menu-arrow">â</div>
+        <div class="menu-arrow">→</div>
       </div>
 
       <div class="menu-card" onclick="iniciarAtendimento()">
-        <div class="menu-icon">ð¬</div>
+        <div class="menu-icon">💬</div>
         <div class="menu-card-content">
           <strong>Chat por texto</strong>
           <span>Converse com nossa equipe por mensagem de texto.</span>
         </div>
-        <div class="menu-arrow">â</div>
+        <div class="menu-arrow">→</div>
       </div>
 
       <div class="menu-card" onclick="solicitarAjuda()">
-        <div class="menu-icon">â¡</div>
+        <div class="menu-icon">⚡</div>
         <div class="menu-card-content">
           <strong>Atendimento urgente</strong>
-          <span>Precisa de ajuda rÃ¡pida? Solicite atendimento agora.</span>
+          <span>Precisa de ajuda rápida? Solicite atendimento agora.</span>
         </div>
-        <div class="menu-arrow">â</div>
+        <div class="menu-arrow">→</div>
       </div>
 
       <div class="menu-card" onclick="abrirPagina('pagina-ajuda-info')">
         <div class="menu-icon">?</div>
         <div class="menu-card-content">
-          <strong>DÃºvidas e informaÃ§Ãµes</strong>
-          <span>Consulte informaÃ§Ãµes sobre exames, consultas, preparo e mais.</span>
+          <strong>Dúvidas e informações</strong>
+          <span>Consulte informações sobre exames, consultas, preparo e mais.</span>
         </div>
-        <div class="menu-arrow">â</div>
+        <div class="menu-arrow">→</div>
       </div>
 
       <div class="info-acessibilidade">
-        ð¤ ConteÃºdo acessÃ­vel em Libras e texto.
+        🤟 Conteúdo acessível em Libras e texto.
       </div>
 
       <button class="btn-cinza" style="margin-top:20px" onclick="sairPaciente()">
@@ -782,46 +782,46 @@ button{cursor:pointer}
       </button>
     </div>
 
-    <!-- COMUNICADOR ACESSÃVEL -->
+    <!-- COMUNICADOR ACESSÍVEL -->
     <div id="pagina-comunicador" class="pagina">
 
-      <h2>Comunicador acessÃ­vel</h2>
+      <h2>Comunicador acessível</h2>
       <p class="paciente-sub">
-        Selecione Ã­cones e opÃ§Ãµes para informar Ã  equipe o que vocÃª precisa.
-        A informaÃ§Ã£o serÃ¡ enviada em portuguÃªs estruturado para o profissional.
+        Selecione ícones e opções para informar à equipe o que você precisa.
+        A informação será enviada em português estruturado para o profissional.
       </p>
 
       <div class="accessible-box">
 
         <div class="tabs">
-          <button class="tab ativo" onclick="trocarAba('sintomas',this)">ð¤ Sintomas</button>
-          <button class="tab" onclick="trocarAba('triagem',this)">ð Triagem</button>
-          <button class="tab" onclick="trocarAba('necessidades',this)">ð Necessidades</button>
+          <button class="tab ativo" onclick="trocarAba('sintomas',this)">🤒 Sintomas</button>
+          <button class="tab" onclick="trocarAba('triagem',this)">📋 Triagem</button>
+          <button class="tab" onclick="trocarAba('necessidades',this)">🙋 Necessidades</button>
         </div>
 
         <div id="aba-sintomas" class="tab-content ativo">
           <div class="opcoes-estruturadas">
 
             <button class="estrutura-card" onclick="selecionarOpcao('Sintoma','Estou com dor')">
-              <div class="emoji">ð¤</div>
+              <div class="emoji">🤕</div>
               <strong>Estou com dor</strong>
               <span>Dor ou desconforto.</span>
             </button>
 
             <button class="estrutura-card" onclick="selecionarOpcao('Sintoma','Estou com febre')">
-              <div class="emoji">ð¡ï¸</div>
+              <div class="emoji">🌡️</div>
               <strong>Estou com febre</strong>
-              <span>Informar presenÃ§a de febre.</span>
+              <span>Informar presença de febre.</span>
             </button>
 
             <button class="estrutura-card" onclick="selecionarOpcao('Sintoma','Estou com tontura')">
-              <div class="emoji">ðµ</div>
+              <div class="emoji">😵</div>
               <strong>Estou com tontura</strong>
-              <span>SensaÃ§Ã£o de tontura ou fraqueza.</span>
+              <span>Sensação de tontura ou fraqueza.</span>
             </button>
 
             <button class="estrutura-card" onclick="selecionarOpcao('Sintoma','Estou com falta de ar')">
-              <div class="emoji">ð®âð¨</div>
+              <div class="emoji">😮‍💨</div>
               <strong>Estou com falta de ar</strong>
               <span>Informar dificuldade para respirar.</span>
             </button>
@@ -831,40 +831,40 @@ button{cursor:pointer}
         <div id="aba-triagem" class="tab-content">
           <div class="opcoes-estruturadas">
 
-            <button class="estrutura-card" onclick="selecionarOpcao('Triagem','Meu sintoma comeÃ§ou hÃ¡ poucas horas')">
-              <div class="emoji">â±ï¸</div>
-              <strong>ComeÃ§ou hÃ¡ poucas horas</strong>
+            <button class="estrutura-card" onclick="selecionarOpcao('Triagem','Meu sintoma começou há poucas horas')">
+              <div class="emoji">⏱️</div>
+              <strong>Começou há poucas horas</strong>
               <span>HOJE + POUCO TEMPO</span>
             </button>
 
-            <button class="estrutura-card" onclick="selecionarOpcao('Triagem','Meu sintoma comeÃ§ou hÃ¡ vÃ¡rios dias')">
-              <div class="emoji">ð</div>
-              <strong>ComeÃ§ou hÃ¡ vÃ¡rios dias</strong>
+            <button class="estrutura-card" onclick="selecionarOpcao('Triagem','Meu sintoma começou há vários dias')">
+              <div class="emoji">📅</div>
+              <strong>Começou há vários dias</strong>
               <span>DIAS + PASSADO</span>
             </button>
 
-            <button class="estrutura-card" onclick="selecionarOpcao('Triagem','Uso medicaÃ§Ã£o contÃ­nua')">
-              <div class="emoji">ð</div>
-              <strong>Uso medicaÃ§Ã£o contÃ­nua</strong>
-              <span>Informar uso diÃ¡rio de medicamento.</span>
+            <button class="estrutura-card" onclick="selecionarOpcao('Triagem','Uso medicação contínua')">
+              <div class="emoji">💊</div>
+              <strong>Uso medicação contínua</strong>
+              <span>Informar uso diário de medicamento.</span>
             </button>
 
             <button class="estrutura-card" onclick="selecionarOpcao('Triagem','Tenho alergia a medicamentos')">
-              <div class="emoji">â ï¸</div>
+              <div class="emoji">⚠️</div>
               <strong>Tenho alergia a medicamentos</strong>
-              <span>ALERGIA + REMÃDIO</span>
+              <span>ALERGIA + REMÉDIO</span>
             </button>
 
-            <button class="estrutura-card" onclick="selecionarOpcao('Triagem','Tenho pressÃ£o alta')">
-              <div class="emoji">ð©¸</div>
-              <strong>Tenho pressÃ£o alta</strong>
-              <span>Informar histÃ³rico de pressÃ£o alta.</span>
+            <button class="estrutura-card" onclick="selecionarOpcao('Triagem','Tenho pressão alta')">
+              <div class="emoji">🩸</div>
+              <strong>Tenho pressão alta</strong>
+              <span>Informar histórico de pressão alta.</span>
             </button>
 
-            <button class="estrutura-card" onclick="selecionarOpcao('Triagem','Estou grÃ¡vida')">
-              <div class="emoji">ð¤°</div>
-              <strong>Estou grÃ¡vida</strong>
-              <span>Informar gravidez Ã  equipe.</span>
+            <button class="estrutura-card" onclick="selecionarOpcao('Triagem','Estou grávida')">
+              <div class="emoji">🤰</div>
+              <strong>Estou grávida</strong>
+              <span>Informar gravidez à equipe.</span>
             </button>
           </div>
         </div>
@@ -872,26 +872,26 @@ button{cursor:pointer}
         <div id="aba-necessidades" class="tab-content">
           <div class="opcoes-estruturadas">
 
-            <button class="estrutura-card" onclick="selecionarOpcao('Necessidade','Preciso de intÃ©rprete de Libras')">
-              <div class="emoji">ð¤</div>
-              <strong>Preciso de intÃ©rprete</strong>
+            <button class="estrutura-card" onclick="selecionarOpcao('Necessidade','Preciso de intérprete de Libras')">
+              <div class="emoji">🤟</div>
+              <strong>Preciso de intérprete</strong>
               <span>Solicitar apoio em Libras.</span>
             </button>
 
             <button class="estrutura-card" onclick="selecionarOpcao('Necessidade','Preciso de ajuda para me locomover')">
-              <div class="emoji">â¿</div>
+              <div class="emoji">♿</div>
               <strong>Preciso de ajuda para me locomover</strong>
-              <span>Solicitar auxÃ­lio presencial.</span>
+              <span>Solicitar auxílio presencial.</span>
             </button>
 
             <button class="estrutura-card" onclick="selecionarOpcao('Necessidade','Preciso entender o procedimento')">
-              <div class="emoji">â</div>
+              <div class="emoji">❓</div>
               <strong>Preciso entender o procedimento</strong>
-              <span>Solicitar explicaÃ§Ã£o acessÃ­vel.</span>
+              <span>Solicitar explicação acessível.</span>
             </button>
 
             <button class="estrutura-card" onclick="selecionarOpcao('Necessidade','Preciso falar com a equipe')">
-              <div class="emoji">ð©ââï¸</div>
+              <div class="emoji">👩‍⚕️</div>
               <strong>Preciso falar com a equipe</strong>
               <span>Solicitar contato com profissional.</span>
             </button>
@@ -899,50 +899,50 @@ button{cursor:pointer}
         </div>
 
         <div class="info-acessibilidade">
-          Toque em uma opÃ§Ã£o para enviÃ¡-la ao profissional.
+          Toque em uma opção para enviá-la ao profissional.
         </div>
       </div>
 
       <button class="btn-cinza btn-voltar-pagina" onclick="abrirPagina('pagina-inicio')">
-        â Voltar
+        ← Voltar
       </button>
     </div>
 
-    <!-- VÃDEO -->
+    <!-- VÍDEO -->
     <div id="pagina-libras" class="pagina">
-      <h2>ð¤ Especialista em Libras</h2>
-      <p class="paciente-sub">Ãrea preparada para videochamada em Libras.</p>
+      <h2>🤟 Especialista em Libras</h2>
+      <p class="paciente-sub">Área preparada para videochamada em Libras.</p>
 
-      <div class="video">ð¤</div>
+      <div class="video">🤟</div>
 
       <div class="video-info">
-        <strong>Atendimento acessÃ­vel</strong><br>
-        Esta tela representa a chamada de vÃ­deo. A integraÃ§Ã£o com um serviÃ§o de videochamada pode ser adicionada posteriormente.
+        <strong>Atendimento acessível</strong><br>
+        Esta tela representa a chamada de vídeo. A integração com um serviço de videochamada pode ser adicionada posteriormente.
       </div>
 
       <button class="btn-principal" onclick="iniciarVideoSimulado()">
-        ð¹ Iniciar VÃ­deo
+        📹 Iniciar Vídeo
       </button>
 
       <br><br>
 
       <button class="btn-cinza" onclick="abrirPagina('pagina-inicio')">
-        â Voltar
+        ← Voltar
       </button>
     </div>
 
     <!-- CHAT -->
     <div id="pagina-chat" class="pagina">
-      <h2>ð¬ Atendimento por Texto</h2>
-      <p class="paciente-sub">Sua conversa Ã© sincronizada com o profissional.</p>
+      <h2>💬 Atendimento por Texto</h2>
+      <p class="paciente-sub">Sua conversa é sincronizada com o profissional.</p>
 
       <div id="codigo-paciente" class="codigo-atendimento">
-        <span>CÃ³digo do atendimento</span>
+        <span>Código do atendimento</span>
         <strong id="numero-atendimento">-</strong>
       </div>
 
       <div id="status-chat-paciente" class="status-atendimento">
-        ð¡ Aguardando atendimento...
+        🟡 Aguardando atendimento...
       </div>
 
       <div class="chat" id="chat-paciente"></div>
@@ -953,26 +953,26 @@ button{cursor:pointer}
       </div>
 
       <button class="btn-cinza btn-voltar-pagina" onclick="abrirPagina('pagina-comunicador')">
-        ð¤ Comunicador acessÃ­vel
+        🤟 Comunicador acessível
       </button>
 
       <button class="btn-cinza btn-voltar-pagina" onclick="abrirPagina('pagina-inicio')">
-        â InÃ­cio
+        ← Início
       </button>
     </div>
 
     <!-- URGENTE -->
     <div id="pagina-ajuda" class="pagina">
-      <h2>ð¨ Atendimento urgente</h2>
-      <p class="paciente-sub">Solicite ajuda presencial Ã  equipe do hospital.</p>
+      <h2>🚨 Atendimento urgente</h2>
+      <p class="paciente-sub">Solicite ajuda presencial à equipe do hospital.</p>
 
       <div style="background:#fee2e2;color:#b91c1c;padding:25px;border-radius:18px;text-align:center;margin-bottom:20px;">
         <strong>Deseja solicitar ajuda presencial?</strong>
-        <p style="margin-top:8px">A equipe serÃ¡ avisada pelo painel do profissional.</p>
+        <p style="margin-top:8px">A equipe será avisada pelo painel do profissional.</p>
       </div>
 
       <button class="btn-danger" onclick="confirmarAjuda()">
-        ð¨ Sim, solicitar ajuda
+        🚨 Sim, solicitar ajuda
       </button>
 
       <br><br>
@@ -982,33 +982,33 @@ button{cursor:pointer}
       </button>
     </div>
 
-    <!-- DÃVIDAS -->
+    <!-- DÚVIDAS -->
     <div id="pagina-ajuda-info" class="pagina">
-      <h2>â DÃºvidas e informaÃ§Ãµes</h2>
-      <p class="paciente-sub">Selecione uma informaÃ§Ã£o para visualizar.</p>
+      <h2>❓ Dúvidas e informações</h2>
+      <p class="paciente-sub">Selecione uma informação para visualizar.</p>
 
-      <div class="card" onclick="mostrarInfo('Consulta','Para consultas, confirme o horÃ¡rio e procure a recepÃ§Ã£o ao chegar.')">
-        <div class="card-icon">ð</div>
-        <div><b>Consultas</b><span>InformaÃ§Ãµes sobre horÃ¡rios e atendimento.</span></div>
+      <div class="card" onclick="mostrarInfo('Consulta','Para consultas, confirme o horário e procure a recepção ao chegar.')">
+        <div class="card-icon">📅</div>
+        <div><b>Consultas</b><span>Informações sobre horários e atendimento.</span></div>
       </div>
 
-      <div class="card" onclick="mostrarInfo('Exames','A equipe informarÃ¡ o preparo necessÃ¡rio e o local do exame.')">
-        <div class="card-icon">ð§ª</div>
-        <div><b>Exames</b><span>InformaÃ§Ãµes sobre exames e preparo.</span></div>
+      <div class="card" onclick="mostrarInfo('Exames','A equipe informará o preparo necessário e o local do exame.')">
+        <div class="card-icon">🧪</div>
+        <div><b>Exames</b><span>Informações sobre exames e preparo.</span></div>
       </div>
 
-      <div class="card" onclick="mostrarInfo('Medicamentos','Informe Ã  equipe os medicamentos de uso contÃ­nuo e possÃ­veis alergias.')">
-        <div class="card-icon">ð</div>
-        <div><b>Medicamentos</b><span>InformaÃ§Ãµes para comunicar seu uso de medicamentos.</span></div>
+      <div class="card" onclick="mostrarInfo('Medicamentos','Informe à equipe os medicamentos de uso contínuo e possíveis alergias.')">
+        <div class="card-icon">💊</div>
+        <div><b>Medicamentos</b><span>Informações para comunicar seu uso de medicamentos.</span></div>
       </div>
 
       <div class="card" onclick="abrirPagina('pagina-comunicador')">
-        <div class="card-icon">ð¤</div>
-        <div><b>NÃ£o encontrei minha dÃºvida</b><span>Use o comunicador acessÃ­vel para falar com a equipe.</span></div>
+        <div class="card-icon">🤟</div>
+        <div><b>Não encontrei minha dúvida</b><span>Use o comunicador acessível para falar com a equipe.</span></div>
       </div>
 
       <button class="btn-cinza" onclick="abrirPagina('pagina-inicio')">
-        â Voltar
+        ← Voltar
       </button>
     </div>
 
@@ -1033,7 +1033,7 @@ button{cursor:pointer}
 
       <hr style="margin:20px 0;border:0;border-top:1px solid #e2e8f0;">
 
-      <h3>HistÃ³rico</h3>
+      <h3>Histórico</h3>
 
       <div id="historico-atendimentos">
         <div style="color:#64748b;font-size:13px;text-align:center;padding:20px 0;" id="sem-historico">
@@ -1046,9 +1046,9 @@ button{cursor:pointer}
 
       <div id="sem-paciente" class="sem-paciente">
         <div>
-          <div style="font-size:60px;margin-bottom:15px;">ð¬</div>
+          <div style="font-size:60px;margin-bottom:15px;">💬</div>
           <h2>Nenhum paciente selecionado</h2>
-          <p>Quando um paciente solicitar atendimento, ele aparecerÃ¡ no menu ao lado.</p>
+          <p>Quando um paciente solicitar atendimento, ele aparecerá no menu ao lado.</p>
         </div>
       </div>
 
@@ -1056,7 +1056,7 @@ button{cursor:pointer}
 
         <div class="topo-atendimento">
           <div>
-            <strong>ð¢ Paciente conectado</strong>
+            <strong>🟢 Paciente conectado</strong>
             <div id="codigo-atendente" style="color:#64748b;font-size:12px;margin-top:4px;">
               Atendimento
             </div>
@@ -1067,33 +1067,33 @@ button{cursor:pointer}
           </button>
         </div>
 
-        <!-- RESPOSTAS RÃPIDAS ADICIONADAS -->
+        <!-- RESPOSTAS RÁPIDAS ADICIONADAS -->
         <div class="respostas-rapidas">
-          <h3>Respostas rÃ¡pidas</h3>
+          <h3>Respostas rápidas</h3>
 
           <div class="macros">
             <button class="macro" onclick="enviarMacro('Entendi. Vamos cuidar disso agora.')">
-              ð Entendi
+              👍 Entendi
             </button>
 
-            <button class="macro" onclick="enviarMacro('O mÃ©dico vai te atender em instantes.')">
-              ð¨ââï¸ MÃ©dico
+            <button class="macro" onclick="enviarMacro('O médico vai te atender em instantes.')">
+              👨‍⚕️ Médico
             </button>
 
-            <button class="macro" onclick="enviarMacro('Vou medir sua pressÃ£o e temperatura.')">
-              ð©º AvaliaÃ§Ã£o
+            <button class="macro" onclick="enviarMacro('Vou medir sua pressão e temperatura.')">
+              🩺 Avaliação
             </button>
 
-            <button class="macro" onclick="enviarMacro('VocÃª vai receber uma medicaÃ§Ã£o.')">
-              ð MedicaÃ§Ã£o
+            <button class="macro" onclick="enviarMacro('Você vai receber uma medicação.')">
+              💉 Medicação
             </button>
 
             <button class="macro" onclick="enviarMacro('Precisamos fazer um exame.')">
-              ð§ª Exame
+              🧪 Exame
             </button>
 
-            <button class="macro" onclick="enviarMacro('VocÃª jÃ¡ pode ir para casa. Descanse.')">
-              ð  Alta
+            <button class="macro" onclick="enviarMacro('Você já pode ir para casa. Descanse.')">
+              🏠 Alta
             </button>
           </div>
         </div>
@@ -1113,9 +1113,9 @@ button{cursor:pointer}
     <aside class="telemetria">
 
       <div class="tele-card">
-        <small>Estado da conexÃ£o</small>
+        <small>Estado da conexão</small>
         <strong style="color:#10b981" id="estado-conexao">
-          ð¢ Firebase online
+          🟢 Firebase online
         </strong>
       </div>
 
@@ -1125,17 +1125,17 @@ button{cursor:pointer}
       </div>
 
       <div class="tele-card">
-        <small>SolicitaÃ§Ã£o</small>
+        <small>Solicitação</small>
         <strong id="status-solicitacao">Nenhuma</strong>
       </div>
 
       <div class="tele-card">
-        <small>InformaÃ§Ãµes estruturadas</small>
+        <small>Informações estruturadas</small>
         <strong id="tele-estruturadas">Nenhuma</strong>
       </div>
 
       <button class="btn-cinza" onclick="sairAtendente()" style="width:100%">
-        ðª Sair
+        🚪 Sair
       </button>
 
     </aside>
@@ -1254,7 +1254,7 @@ function gerarCodigoAtendimento(){
 }
 
 /* =========================
-   COMUNICADOR ACESSÃVEL
+   COMUNICADOR ACESSÍVEL
 ========================= */
 
 function abrirComunicador(){
@@ -1297,12 +1297,12 @@ async function selecionarOpcao(categoria,texto){
       }
     });
 
-    mostrarNotificacao("InformaÃ§Ã£o enviada Ã  equipe.");
+    mostrarNotificacao("Informação enviada à equipe.");
     abrirPagina("pagina-chat");
 
   }catch(erro){
     console.error(erro);
-    alert("NÃ£o foi possÃ­vel enviar esta informaÃ§Ã£o.");
+    alert("Não foi possível enviar esta informação.");
   }
 }
 
@@ -1330,8 +1330,8 @@ function limparChatPaciente(){
   document.getElementById("chat-paciente").innerHTML=`
     <div class="mensagem sistema">
       <b>Hospital Cuidar</b><br>
-      OlÃ¡! VocÃª entrou no atendimento.<br><br>
-      Se preferir, use o <b>Comunicador acessÃ­vel</b> para enviar sintomas, necessidades e informaÃ§Ãµes de triagem.
+      Olá! Você entrou no atendimento.<br><br>
+      Se preferir, use o <b>Comunicador acessível</b> para enviar sintomas, necessidades e informações de triagem.
     </div>
   `;
 }
@@ -1352,14 +1352,14 @@ async function iniciarAtendimento(){
     await criarAtendimentoSilencioso();
 
     document.getElementById("status-chat-paciente").innerHTML=
-      "ð¡ Aguardando um atendente responder...";
+      "🟡 Aguardando um atendente responder...";
 
   }catch(erro){
     console.error("Erro ao criar atendimento:",erro);
 
     alert(
-      "NÃ£o foi possÃ­vel iniciar o atendimento.\n\n"+
-      "Verifique se o Cloud Firestore estÃ¡ ativado e se as regras permitem acesso."
+      "Não foi possível iniciar o atendimento.\n\n"+
+      "Verifique se o Cloud Firestore está ativado e se as regras permitem acesso."
     );
   }
 }
@@ -1407,7 +1407,7 @@ function iniciarListenerMensagensPaciente(){
     },erro=>{
       console.error("Erro no listener do paciente:",erro);
       document.getElementById("status-chat-paciente").innerHTML=
-        "ð´ Erro ao atualizar a conversa.";
+        "🔴 Erro ao atualizar a conversa.";
     });
 
   if(unsubscribeStatusPaciente) unsubscribeStatusPaciente();
@@ -1422,13 +1422,13 @@ function iniciarListenerMensagensPaciente(){
 
       if(dados.status==="em_atendimento"){
         document.getElementById("status-chat-paciente").innerHTML=
-          "ð¢ VocÃª estÃ¡ conversando com um profissional.";
+          "🟢 Você está conversando com um profissional.";
       }else if(dados.status==="finalizado"){
         document.getElementById("status-chat-paciente").innerHTML=
-          "âª Atendimento finalizado.";
+          "⚪ Atendimento finalizado.";
       }else{
         document.getElementById("status-chat-paciente").innerHTML=
-          "ð¡ Aguardando profissional...";
+          "🟡 Aguardando profissional...";
       }
     });
 }
@@ -1474,7 +1474,7 @@ async function enviarPaciente(){
 
   }catch(erro){
     console.error("Erro ao enviar mensagem:",erro);
-    alert("NÃ£o foi possÃ­vel enviar a mensagem.");
+    alert("Não foi possível enviar a mensagem.");
   }
 }
 
@@ -1483,11 +1483,11 @@ function enterPaciente(event){
 }
 
 /* =========================
-   VÃDEO / INFORMAÃÃES
+   VÍDEO / INFORMAÇÕES
 ========================= */
 
 function iniciarVideoSimulado(){
-  mostrarNotificacao("ð¹ MÃ³dulo de videochamada preparado para integraÃ§Ã£o.");
+  mostrarNotificacao("📹 Módulo de videochamada preparado para integração.");
 }
 
 function mostrarInfo(titulo,texto){
@@ -1521,16 +1521,16 @@ async function solicitarAjuda(){
       .add({
         remetente:"sistema",
         remetenteNome:"Sistema",
-        texto:"ð¨ O paciente solicitou atendimento urgente/presencial.",
+        texto:"🚨 O paciente solicitou atendimento urgente/presencial.",
         criadoEm:firebase.firestore.FieldValue.serverTimestamp()
       });
 
-    mostrarNotificacao("ð¨ SolicitaÃ§Ã£o enviada Ã  equipe.");
+    mostrarNotificacao("🚨 Solicitação enviada à equipe.");
     abrirPagina("pagina-inicio");
 
   }catch(erro){
     console.error(erro);
-    alert("NÃ£o foi possÃ­vel enviar a solicitaÃ§Ã£o.");
+    alert("Não foi possível enviar a solicitação.");
   }
 }
 
@@ -1562,7 +1562,7 @@ function ouvirPacientes(){
 
       snapshot.docChanges().forEach(change=>{
         if(change.type==="added" && papelAtual==="atendente"){
-          mostrarNotificacao("ð Novo atendimento recebido.");
+          mostrarNotificacao("🔔 Novo atendimento recebido.");
         }
       });
 
@@ -1579,11 +1579,11 @@ function ouvirPacientes(){
         };
 
         const status=dados.status==="em_atendimento"
-          ? "ð¢ Em atendimento"
-          : "ð¡ Aguardando";
+          ? "🟢 Em atendimento"
+          : "🟡 Aguardando";
 
         const urgente=dados.solicitacaoAjuda
-          ? "<br><span style='color:#b91c1c;font-weight:bold'>ð¨ URGENTE</span>"
+          ? "<br><span style='color:#b91c1c;font-weight:bold'>🚨 URGENTE</span>"
           : "";
 
         div.innerHTML=`
@@ -1601,7 +1601,7 @@ function ouvirPacientes(){
     },erro=>{
       console.error("Erro ao carregar pacientes:",erro);
 
-      document.getElementById("estado-conexao").textContent="ð´ Erro no Firebase";
+      document.getElementById("estado-conexao").textContent="🔴 Erro no Firebase";
 
       document.getElementById("lista-pacientes").innerHTML=`
         <div style="color:#b91c1c;font-size:12px;padding:10px;">
@@ -1637,7 +1637,7 @@ async function selecionarPaciente(id){
       dados.codigo || id;
 
     document.getElementById("status-solicitacao").textContent=
-      dados.solicitacaoAjuda ? "ð¨ Ajuda solicitada" : "Nenhuma";
+      dados.solicitacaoAjuda ? "🚨 Ajuda solicitada" : "Nenhuma";
 
     document.getElementById("tele-estruturadas").textContent=
       dados.ultimaInformacaoEstruturada
@@ -1730,7 +1730,7 @@ async function enviarAtendente(){
 
   }catch(erro){
     console.error("Erro ao enviar resposta:",erro);
-    alert("NÃ£o foi possÃ­vel transmitir a mensagem.");
+    alert("Não foi possível transmitir a mensagem.");
   }
 }
 
@@ -1768,7 +1768,7 @@ async function encerrarAtendimento(){
       <strong>Atendimento finalizado</strong>
       <br>
       <span style="color:#10b981;font-size:11px">
-        â ConcluÃ­do
+        ● Concluído
       </span>
     `;
 
@@ -1788,11 +1788,11 @@ async function encerrarAtendimento(){
     document.getElementById("tele-estruturadas").textContent="Nenhuma";
     document.getElementById("chat-atendente").innerHTML="";
 
-    mostrarNotificacao("Atendimento concluÃ­do.");
+    mostrarNotificacao("Atendimento concluído.");
 
   }catch(erro){
     console.error(erro);
-    alert("NÃ£o foi possÃ­vel finalizar o atendimento.");
+    alert("Não foi possível finalizar o atendimento.");
   }
 }
 
@@ -1814,7 +1814,7 @@ function sairAtendente(){
 }
 
 /* =========================
-   UTILITÃRIOS
+   UTILITÁRIOS
 ========================= */
 
 function mostrarNotificacao(texto){
@@ -1845,12 +1845,12 @@ db.collection("teste").doc("conexao").set({
 })
 .then(()=>{
   console.log("Firebase conectado com sucesso!");
-  document.getElementById("estado-conexao").textContent="ð¢ Firebase online";
+  document.getElementById("estado-conexao").textContent="🟢 Firebase online";
 })
 .catch(erro=>{
-  console.error("Erro de conexÃ£o com Firebase:",erro);
+  console.error("Erro de conexão com Firebase:",erro);
   const estado=document.getElementById("estado-conexao");
-  if(estado) estado.textContent="ð´ Firebase indisponÃ­vel";
+  if(estado) estado.textContent="🔴 Firebase indisponível";
 });
 
 esconderTudo();
