@@ -772,23 +772,51 @@ button{cursor:pointer}
 
 .respostas-rapidas h3{
   font-size:18px;
-  margin-bottom:12px;
+  margin-bottom:6px;
 }
 
-.resposta-btn{
+.respostas-rapidas-sub{
+  color:var(--muted);
+  font-size:12px;
+  line-height:1.4;
+  margin-bottom:14px;
+}
+
+.macro-categoria{
+  margin-bottom:16px;
+}
+
+.macro-categoria h4{
+  font-size:12px;
+  color:var(--teal-dark);
+  text-transform:uppercase;
+  letter-spacing:.4px;
+  margin-bottom:8px;
+}
+
+.macros{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:7px;
+  margin-bottom:0;
+}
+
+.macro{
   width:100%;
   text-align:left;
-  border:1px solid var(--border);
-  background:var(--soft);
-  padding:13px 14px;
-  border-radius:15px;
-  margin-bottom:9px;
-  color:var(--text);
+  background:#e8f7f8;
+  color:#17616d;
+  border:1px solid #b9dfe4;
+  padding:10px 11px;
+  border-radius:14px;
+  font-size:12px;
+  line-height:1.35;
   transition:.2s;
 }
 
-.resposta-btn:hover{
+.macro:hover{
   border-color:var(--teal);
+  background:#dff2f4;
   transform:translateY(-1px);
 }
 
@@ -1786,55 +1814,76 @@ button{cursor:pointer}
 
 <div class="respostas-rapidas">
 
-  <h3>Respostas rápidas</h3>
+  <h3>💬 Respostas rápidas</h3>
+  <p class="respostas-rapidas-sub">
+    Opções prontas para deixar a comunicação mais clara, acolhedora e objetiva.
+  </p>
 
-  <div class="macros">
+  <div class="macro-categoria">
+    <h4>🤝 Acolhimento</h4>
+    <div class="macros">
+      <button class="macro" onclick="enviarMacro('Olá! Entendi o que você informou. Estou aqui para ajudar.')">👋 Acolher</button>
+      <button class="macro" onclick="enviarMacro('Pode ficar tranquilo(a). Vou acompanhar seu atendimento e registrar as informações que você me passar.')">💙 Apoio</button>
+      <button class="macro" onclick="enviarMacro('Obrigado por me explicar. Vou verificar essa informação com atenção.')">📝 Confirmar</button>
+      <button class="macro" onclick="enviarMacro('Se tiver dificuldade para explicar por texto, você também pode usar o Comunicador acessível.')">🤟 Libras</button>
+    </div>
+  </div>
 
-    <button
-      class="macro"
-      onclick="enviarMacro('Entendi. Vamos cuidar disso agora.')"
-    >
-      👍 Entendi
-    </button>
+  <div class="macro-categoria">
+    <h4>🤕 Dor e sintomas</h4>
+    <div class="macros">
+      <button class="macro" onclick="enviarMacro('Entendi. Você pode me informar onde está sentindo a dor?')">📍 Local da dor</button>
+      <button class="macro" onclick="enviarMacro('De 0 a 10, sendo 0 nenhuma dor e 10 uma dor muito forte, quanto está doendo?')">🔢 Intensidade</button>
+      <button class="macro" onclick="enviarMacro('Quando essa dor começou?')">⏱️ Quando começou</button>
+      <button class="macro" onclick="enviarMacro('A dor está melhorando, piorando ou continua igual?')">🔄 Evolução</button>
+      <button class="macro" onclick="enviarMacro('Além da dor, você está sentindo algum outro sintoma?')">🤒 Outros sintomas</button>
+      <button class="macro" onclick="enviarMacro('Você consegue me explicar um pouco melhor o que está sentindo?')">💬 Explicar sintomas</button>
+    </div>
+  </div>
 
-    <button
-      class="macro"
-      onclick="enviarMacro('O médico vai te atender em instantes.')"
-    >
-      👨‍⚕️ Médico
-    </button>
+  <div class="macro-categoria">
+    <h4>📋 Triagem</h4>
+    <div class="macros">
+      <button class="macro" onclick="enviarMacro('Vou fazer algumas perguntas para entender melhor o que você está sentindo.')">🩺 Iniciar triagem</button>
+      <button class="macro" onclick="enviarMacro('Vou verificar seus sinais e registrar as informações para a equipe responsável.')">🌡️ Avaliação</button>
+      <button class="macro" onclick="enviarMacro('Você está com febre ou percebeu aumento da temperatura?')">🌡️ Febre</button>
+      <button class="macro" onclick="enviarMacro('Você está sentindo tontura, fraqueza ou algum mal-estar?')">😵 Mal-estar</button>
+      <button class="macro" onclick="enviarMacro('Você está com alguma dificuldade para respirar neste momento?')">😮‍💨 Respiração</button>
+      <button class="macro" onclick="enviarMacro('Você usa algum medicamento continuamente ou tem alguma alergia a medicamentos?')">💊 Medicamentos</button>
+    </div>
+  </div>
 
-    <button
-      class="macro"
-      onclick="enviarMacro('Vou medir sua pressão e temperatura.')"
-    >
-      🩺 Avaliação
-    </button>
+  <div class="macro-categoria">
+    <h4>👨‍⚕️ Atendimento</h4>
+    <div class="macros">
+      <button class="macro" onclick="enviarMacro('Seu atendimento está em andamento. Assim que houver uma atualização, informaremos você.')">🟢 Em atendimento</button>
+      <button class="macro" onclick="enviarMacro('Vou encaminhar suas informações para o profissional responsável pelo seu atendimento.')">👨‍⚕️ Encaminhar</button>
+      <button class="macro" onclick="enviarMacro('O profissional responsável será informado e dará continuidade ao seu atendimento.')">🩺 Profissional</button>
+      <button class="macro" onclick="enviarMacro('Obrigado por aguardar. Estamos dando continuidade ao seu atendimento.')">⏳ Aguardar</button>
+    </div>
+  </div>
 
-    <button
-      class="macro"
-      onclick="enviarMacro('Você vai receber uma medicação.')"
-    >
-      💉 Medicação
-    </button>
+  <div class="macro-categoria">
+    <h4>🧪 Procedimentos</h4>
+    <div class="macros">
+      <button class="macro" onclick="enviarMacro('Precisamos realizar um exame. A equipe vai orientar você sobre as próximas etapas.')">🧪 Exame</button>
+      <button class="macro" onclick="enviarMacro('A equipe vai explicar o procedimento antes de realizá-lo. Se tiver alguma dúvida, pode me perguntar.')">❓ Explicar</button>
+      <button class="macro" onclick="enviarMacro('Vou verificar as informações necessárias para o seu procedimento.')">📋 Verificar</button>
+      <button class="macro" onclick="enviarMacro('A equipe responsável vai orientar você sobre a medicação, conforme a avaliação do atendimento.')">💊 Medicação</button>
+    </div>
+  </div>
 
-    <button
-      class="macro"
-      onclick="enviarMacro('Precisamos fazer um exame.')"
-    >
-      🧪 Exame
-    </button>
-
-    <button
-      class="macro"
-      onclick="enviarMacro('Você já pode ir para casa. Descanse.')"
-    >
-      🏠 Alta
-    </button>
-
+  <div class="macro-categoria">
+    <h4>🏁 Finalização</h4>
+    <div class="macros">
+      <button class="macro" onclick="enviarMacro('Seu atendimento foi concluído. Obrigado por utilizar o Hospital Cuidar.')">✅ Concluir</button>
+      <button class="macro" onclick="enviarMacro('A equipe finalizou esta etapa do atendimento. Caso precise de novas orientações, procure a equipe responsável.')">🏠 Orientação final</button>
+      <button class="macro" onclick="enviarMacro('Obrigado por conversar conosco. Esperamos ter ajudado você.')">💙 Agradecer</button>
+    </div>
   </div>
 
 </div>
+
 
 
 <div
